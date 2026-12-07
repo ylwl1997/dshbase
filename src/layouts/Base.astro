@@ -2,6 +2,7 @@
 import { getAbsoluteLocaleUrl } from 'astro:i18n';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import { fitTitle, fitDescription } from '../../functions/_data/plugin-seo.js';
 
 interface Props {
   title: string;
@@ -17,6 +18,8 @@ const { title, description, currentPath: rawPath, robots = 'index, follow, max-i
 /** Strip accidental `/zh` prefix so twin URLs / canonical stay locale-agnostic. */
 const currentPath = rawPath.replace(/^\/zh(?=\/|$)/, '') || '/';
 const locale = Astro.currentLocale ?? 'en';
+const seoTitle = fitTitle(title, 68);
+const seoDescription = fitDescription(description, 158, locale);
 const htmlLang = locale === 'en' ? 'en' : 'zh-CN';
 const canonical = getAbsoluteLocaleUrl(locale, currentPath);
 const enUrl = getAbsoluteLocaleUrl('en', currentPath);
@@ -34,8 +37,8 @@ const t = {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{title}</title>
-  <meta name="description" content={description}>
+  <title>{seoTitle}</title>
+  <meta name="description" content={seoDescription}>
   <meta name="robots" content={robots}>
   {googlebot && <meta name="googlebot" content={googlebot} />}
   <link rel="canonical" href={canonical}>
@@ -45,8 +48,8 @@ const t = {
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="dshbase">
-  <meta property="og:title" content={title}>
-  <meta property="og:description" content={description}>
+  <meta property="og:title" content={seoTitle}>
+  <meta property="og:description" content={seoDescription}>
   <meta property="og:url" content={canonical}>
   <meta property="og:image" content={ogImage}>
   <meta property="og:image:width" content="1200">
@@ -55,8 +58,8 @@ const t = {
   <meta property="og:locale" content={ogLocale}>
   <meta property="og:locale:alternate" content={ogLocale === 'en_US' ? 'zh_CN' : 'en_US'}>
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content={title}>
-  <meta name="twitter:description" content={description}>
+  <meta name="twitter:title" content={seoTitle}>
+  <meta name="twitter:description" content={seoDescription}>
   <meta name="twitter:image" content={ogImage}>
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org',
@@ -93,7 +96,7 @@ const t = {
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
     <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">&times;</button>
-    <img id="lightbox-img" alt="">
+    <img id="lightbox-img" alt="Image preview">
   </div>
 
   <!-- Social Bar -->

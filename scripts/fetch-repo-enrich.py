@@ -194,6 +194,21 @@ def sanitize_html(html, repo=None, branch="main"):
                 return f'{attr}="{cdn}{clean}"'
             return f'{attr}="{gh_base}{clean}"'
         html = re.sub(r'(src|href)="([^"]*)"', _rw, html)
+    # 5. Demote embedded README headings (h1→h2 … h5→h6) when h1 exists so plugin pages keep a single <h1>
+    if re.search(r'<h1(?:\s|>)', html, flags=re.I):
+        for level in range(5, 0, -1):
+            html = re.sub(rf'<h{level}(\s|>)', rf'<h{level + 1}\1', html, flags=re.I)
+            html = re.sub(rf'</h{level}\s*>', f'</h{level + 1}>', html, flags=re.I)
+    # 6. Ensure every <img> has a non-empty alt attribute for SEO/accessibility
+    def _ensure_alt(m):
+        attrs, close = m.group(1), m.group(2)
+        if re.search(r'\balt\s*=\s*(?:"[^"]*[^"\s][^"]*"|\'[^\']*[^\'\s][^\']*\'|[^\s"\'>]+)', attrs, flags=re.I):
+            return m.group(0)
+        cleaned = re.sub(r'\s*\balt(?:\s*=\s*(?:"\s*"|\'\s*\'))?(?=\s|$|/)', '', attrs, flags=re.I)
+        label = (repo.split("/")[-1] if repo else "Plugin") + " screenshot"
+        label = label.replace('"', '&quot;')
+        return f'<img{cleaned} alt="{label}"{close}>'
+    html = re.sub(r'<img\b([^>]*?)(\s*/?)>', _ensure_alt, html, flags=re.I)
     return html
 
 

@@ -48,7 +48,7 @@ function escapeXml(s) {
 
 export async function onRequest(context) {
   const raw = decodeURIComponent(context.params.slug || '');
-  const name = raw.replace(/\.svg$/, '');
+  const name = raw.replace(/\.svg\/?$/, '');
 
   let svg;
   if (data[name] === 'verified') {
@@ -64,6 +64,7 @@ export async function onRequest(context) {
       'Content-Type': 'image/svg+xml; charset=utf-8',
       'Access-Control-Allow-Origin': '*',
       'Cache-Control': 'public, max-age=86400',
+      'X-Robots-Tag': 'noindex, nofollow',
     },
   });
 }

@@ -1,4 +1,5 @@
-import { functionDetailBlocks } from './plugin-install-cmd.js';
+import { functionDetailBlocks, metaInstallPhrase } from './plugin-install-cmd.js';
+import { SLOT_EN, buildPluginTitle, buildPluginDescription } from './plugin-seo.js';
 
 function esc(s) {
   return String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -19,13 +20,6 @@ export function mdToHtml(src) {
   const parts = s.split(/\n{2,}/).map((p) => p.replace(/\n/g, '<br>'));
   return parts.map((p) => `<p>${p}</p>`).join('');
 }
-
-const SLOT = {
-  Developer: 'Tools', 'AI Models': 'Model', 'UI & Skins': 'UI', Knowledge: 'Skills',
-  Desktop: 'Desktop', Automation: 'Workflow', Network: 'Integrations', Browser: 'Browser',
-  Terminal: 'Terminal', Storage: 'Storage', Vision: 'Vision', Data: 'Data',
-  Security: 'Security', Productivity: 'Productivity', Content: 'Content',
-};
 
 function navHtml(zh, langSwitchHref) {
   if (zh) {
@@ -106,14 +100,13 @@ function footerHtml(zh) {
 export function renderPluginPage(p, lang) {
   const zh = lang === 'zh';
   const cat = p.cat || 'Plugin';
-  const slot = SLOT[cat] || 'Plugin';
+  const slot = SLOT_EN[cat] || 'Plugin';
   const name = p.name || p.slug;
   const descRaw = zh ? (p.desc_zh || p.desc || name) : (p.desc || p.desc_zh || name);
   const descHtml = mdToHtml(descRaw);
-  const descMeta = esc(String(descRaw).replace(/\s+/g, ' ').replace(/\*+/g, '').slice(0, 160));
-  const title = zh
-    ? `${esc(name)} — ${esc(slot)} 插件 · DeepSeek Harness | dshbase`
-    : `${esc(name)} — ${esc(slot)} plugin for DeepSeek Harness | dshbase`;
+  const metaHow = metaInstallPhrase(p, zh ? 'zh' : 'en');
+  const descMeta = esc(buildPluginDescription(p, cat, zh ? 'zh' : 'en', { metaHow }));
+  const title = esc(buildPluginTitle(p, cat, zh ? 'zh' : 'en'));
   const path = zh ? `/zh/plugins/${p.slug}/` : `/plugins/${p.slug}/`;
   const twin = zh ? `/plugins/${p.slug}/` : `/zh/plugins/${p.slug}/`;
   const dir = zh ? '/zh/plugins/directory/' : '/plugins/directory/';

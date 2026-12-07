@@ -21,7 +21,7 @@ const trustClass = { Silver: 't-silver', Bronze: 't-bronze', Gold: 't-gold' }[tr
 ---
 <a class="card pcard" href={`/plugins/${p.slug ?? p.name}/`} data-test={p.test} data-npm={isNpm ? '1' : '0'} data-name={p.name} data-slug={p.slug ?? p.name} data-ucs={ucs} data-search={search} data-cat={cat} data-stars={p.stars ?? 0} data-cmd={installCmd}>
   <div class="pcard-head">
-    <img class="pcard-avatar" src={`https://github.com/${_owner(p.url)}.png`} alt="" loading="lazy" onerror="this.remove()" />
+    <img class="pcard-avatar" src={`https://github.com/${_owner(p.url)}.png`} alt={_owner(p.url) ? `${_owner(p.url)} avatar` : `${p.name} avatar`} loading="lazy" onerror="this.remove()" />
     <span class="pcard-owner">@{_owner(p.url)}</span>
     <span class="pcard-right">
       {trust && trust !== 'Unrated' && <span class={`pcard-trust ${trustClass}`}>{trust}</span>}

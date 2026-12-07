@@ -258,7 +258,7 @@ const t = {
 
     function addPlugin(p) {
       const test = p.test === 'verified' ? (lang === 'zh' ? '已验证' : 'verified') : p.test === 'pending' ? (lang === 'zh' ? '未验证' : 'unverified') : (lang === 'zh' ? '已收录' : 'listed');
-      const avatar = p.owner ? `<img src="https://github.com/${esc(p.owner)}.png" alt="" loading="lazy" onerror="this.remove()">` : `<span class="ci-ico">🧩</span>`;
+      const avatar = p.owner ? `<img src="https://github.com/${esc(p.owner)}.png" alt="${esc(p.owner)} avatar" loading="lazy" onerror="this.remove()">` : `<span class="ci-ico">🧩</span>`;
       const a = document.createElement('a');
       a.className = 'cmdk-item'; a.href = localize(`/plugins/${p.slug}/`); a.setAttribute('role', 'option');
       a.innerHTML = `${avatar}<div class="ci-main"><div class="ci-name">${esc(p.name)}</div><div class="ci-meta">★ ${p.stars} · ${test}${p.cat ? ' · ' + esc(p.cat) : ''}</div></div><div class="ci-right"><span class="ci-cmd">${esc(p.cmd)}</span></div>`;

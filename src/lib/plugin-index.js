@@ -11,6 +11,7 @@
  */
 import plugins from '../data/plugins.json';
 import indexable from '../data/indexable-plugins.json';
+export { demoteReadmeHeadings, ensureImgAlt } from '../../functions/_data/plugin-seo.js';
 
 const enSet = new Set(indexable.en);
 const zhSet = new Set(indexable.zh);
@@ -18,18 +19,6 @@ const zhSet = new Set(indexable.zh);
 /** @deprecated Whitelist kept for analytics; plugin pages no longer use this for robots. */
 export function isPluginIndexable(slug, lang = 'en') {
   return lang === 'zh' ? zhSet.has(slug) : enSet.has(slug);
-}
-
-/** Demote README headings one level (h1→h2 … h5→h6) so the page keeps a single h1. */
-export function demoteReadmeHeadings(html) {
-  if (!html) return '';
-  let out = html;
-  for (let n = 5; n >= 1; n--) {
-    const reOpen = new RegExp(`<h${n}(\\s|>)`, 'gi');
-    const reClose = new RegExp(`</h${n}>`, 'gi');
-    out = out.replace(reOpen, `<h${n + 1}$1`).replace(reClose, `</h${n + 1}>`);
-  }
-  return out;
 }
 
 export function allPluginsFlat() {
