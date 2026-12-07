@@ -76,6 +76,18 @@ test('ensureImgAlt fills missing/empty/whitespace alt without duplicating valid 
     ensureImgAlt('<img src="a.png" alt=" Leading space" width="18">', 'Demo screenshot'),
     '<img src="a.png" alt=" Leading space" width="18">',
   );
+  assert.equal(
+    ensureImgAlt('<img src="https://cdn.jsdelivr.net/gh/civaapple-alt/mini-dsh@main/home.jpg">', 'Demo'),
+    '<img src="https://cdn.jsdelivr.net/gh/civaapple-alt/mini-dsh@main/home.jpg" alt="Demo">',
+  );
+  assert.equal(
+    ensureImgAlt('<img src="https://firebasestorage.googleapis.com/v0/b/x/o/a.png?alt=media">', 'Demo'),
+    '<img src="https://firebasestorage.googleapis.com/v0/b/x/o/a.png?alt=media" alt="Demo">',
+  );
+  assert.equal(
+    ensureImgAlt('<img alt="" src="https://cdn.jsdelivr.net/gh/user-alt/repo@main/a.png?alt=media" width="20" />', 'Demo'),
+    '<img src="https://cdn.jsdelivr.net/gh/user-alt/repo@main/a.png?alt=media" width="20" alt="Demo" />',
+  );
 });
 
 test('renderPluginPage outputs compliant SEO tags for EN and ZH dynamic plugin pages', async () => {

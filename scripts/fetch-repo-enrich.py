@@ -199,16 +199,32 @@ def sanitize_html(html, repo=None, branch="main"):
         for level in range(5, 0, -1):
             html = re.sub(rf'<h{level}(\s|>)', rf'<h{level + 1}\1', html, flags=re.I)
             html = re.sub(rf'</h{level}\s*>', f'</h{level + 1}>', html, flags=re.I)
-    # 6. Ensure every <img> has a non-empty alt attribute for SEO/accessibility
+    # 6. Ensure every <img> has a non-empty alt attribute without touching quoted attribute values (e.g. src URLs containing "-alt/" or "?alt=media")
+    _attr_re = re.compile(r'\s*([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s"\'>]+)))?')
     def _ensure_alt(m):
         attrs, close = m.group(1), m.group(2)
-        if re.search(r'\balt\s*=\s*(?:"[^"]*[^"\s][^"]*"|\'[^\']*[^\'\s][^\']*\'|[^\s"\'>]+)', attrs, flags=re.I):
+        kept = []
+        has_valid_alt = False
+        dropped_alt = False
+        for tok in _attr_re.finditer(attrs):
+            full, name, dq, sq, unq = tok.group(0), tok.group(1), tok.group(2), tok.group(3), tok.group(4)
+            if name.lower() == "alt":
+                val = dq if dq is not None else (sq if sq is not None else (unq or ""))
+                if not has_valid_alt and val.strip():
+                    has_valid_alt = True
+                    kept.append(" " + full.lstrip())
+                else:
+                    dropped_alt = True
+            else:
+                kept.append(" " + full.lstrip())
+        if has_valid_alt and not dropped_alt:
             return m.group(0)
-        cleaned = re.sub(r'\s*\balt(?:\s*=\s*(?:"\s*"|\'\s*\'))?(?=\s|$|/)', '', attrs, flags=re.I)
-        label = (repo.split("/")[-1] if repo else "Plugin") + " screenshot"
-        label = label.replace('"', '&quot;')
-        return f'<img{cleaned} alt="{label}"{close}>'
-    html = re.sub(r'<img\b([^>]*?)(\s*/?)>', _ensure_alt, html, flags=re.I)
+        if not has_valid_alt:
+            label = (repo.split("/")[-1] if repo else "Plugin") + " screenshot"
+            label = label.replace('"', '&quot;')
+            kept.append(f' alt="{label}"')
+        return f'<img{"".join(kept)}{close}>'
+    html = re.sub(r'<img\b((?:[^>"\']|"[^"]*"|\'[^\']*\')*?)(\s*/?)>', _ensure_alt, html, flags=re.I)
     return html
 
 

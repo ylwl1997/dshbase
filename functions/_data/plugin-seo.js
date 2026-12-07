@@ -225,14 +225,34 @@ export function demoteReadmeHeadings(html) {
   return out;
 }
 
-/** Ensure every <img> in third-party README HTML has a non-empty alt attribute without duplicating alt. */
+/** Ensure every <img> in third-party README HTML has a non-empty alt attribute without touching quoted attribute values (e.g. src URLs containing "-alt/" or "?alt=media"). */
 export function ensureImgAlt(html, fallbackAlt = 'Plugin screenshot') {
   if (!html) return '';
   const safeAlt = String(fallbackAlt || 'Plugin screenshot')
     .replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  return html.replace(/<img\b([^>]*?)(\s*\/?)>/gi, (m, attrs, close) => {
-    if (/\balt\s*=\s*(?:"[^"]*[^"\s][^"]*"|'[^']*[^'\s][^']*'|[^\s"'>]+)/i.test(attrs)) return m;
-    const cleaned = attrs.replace(/\s*\balt(?:\s*=\s*(?:"\s*"|'\s*'))?(?=\s|$|\/)/gi, '');
-    return `<img${cleaned} alt="${safeAlt}"${close}>`;
+  const attrRe = /\s*([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+)))?/g;
+  return html.replace(/<img\b((?:[^>"']|"[^"]*"|'[^']*')*?)(\s*\/?)>/gi, (m, attrs, close) => {
+    const kept = [];
+    let hasValidAlt = false;
+    let droppedAlt = false;
+    attrRe.lastIndex = 0;
+    let tok;
+    while ((tok = attrRe.exec(attrs)) !== null) {
+      const [full, name, dq, sq, unq] = tok;
+      if (name.toLowerCase() === 'alt') {
+        const val = dq ?? sq ?? unq ?? '';
+        if (!hasValidAlt && val.trim().length > 0) {
+          hasValidAlt = true;
+          kept.push(` ${full.trimStart()}`);
+        } else {
+          droppedAlt = true;
+        }
+      } else {
+        kept.push(` ${full.trimStart()}`);
+      }
+    }
+    if (hasValidAlt && !droppedAlt) return m;
+    if (!hasValidAlt) kept.push(` alt="${safeAlt}"`);
+    return `<img${kept.join('')}${close}>`;
   });
 }
