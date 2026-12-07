@@ -13,7 +13,7 @@ are omitted from every sitemap — Ahrefs/GSC must not see redirecting locs.
 
 Also writes public/sitemap.xml as a copy of the index so old submissions still resolve.
 """
-import json, os, re, subprocess
+import importlib.util, json, os, re, subprocess
 from datetime import date
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -22,7 +22,17 @@ SITE = 'https://dshbase.com'
 TODAY = date.today().isoformat()
 MAX = 5000
 
+def _load_fallback_mod():
+    path = os.path.join(os.path.dirname(__file__), 'gen-plugin-fallback.py')
+    spec = importlib.util.spec_from_file_location('gen_plugin_fallback', path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
 plugins = json.load(open(os.path.join(ROOT, 'src', 'data', 'plugins.json'), encoding='utf-8'))
+# Keep Pages Function fallback map in sync first so sitemaps only emit renderable (200 OK) URLs.
+_fb_mod = _load_fallback_mod()
+fallback_map, ssg_en_slugs, ssg_zh_slugs = _fb_mod.generate_fallback(plugins)
 readmes = {}
 try:
     readmes = json.load(open(os.path.join(ROOT, 'src', 'data', 'readmes.json'), encoding='utf-8'))
@@ -48,6 +58,11 @@ def load_redirected_plugin_slugs():
     return slugs
 
 REDIRECTED = load_redirected_plugin_slugs()
+# Slugs reserved or 301-renamed in functions/plugins/[slug].js & functions/zh/plugins/[slug].js
+FUNCTION_NON_PLUGIN_SLUGS = {'directory', 'compare', 'dsh-plugin-market-internal'}
+EXCLUDED_SLUGS = REDIRECTED | FUNCTION_NON_PLUGIN_SLUGS
+RENDERABLE_EN = (ssg_en_slugs | set(fallback_map.keys())) - EXCLUDED_SLUGS
+RENDERABLE_ZH = (ssg_zh_slugs | set(fallback_map.keys())) - EXCLUDED_SLUGS
 
 def git_date(relpath):
     try:
@@ -64,8 +79,11 @@ def plugin_lastmod(slug, p):
         v = r.get(k)
         if v:
             return str(v)[:10]
-    added = (p.get('added') or '')[:10]
-    return added or TODAY
+    for k in ('updated', 'added'):
+        v = p.get(k)
+        if v:
+            return str(v)[:10]
+    return TODAY
 
 # Intentional noindex omissions (must never appear in any sitemap shard):
 # - /privacy/ (and zh twin) — noindex by design; not listed in STATIC
@@ -140,18 +158,33 @@ for f in sorted(os.listdir(blog_dir)):
 
 idx_plugins = []
 all_plugins = []
+seen_slugs = set()
 skipped = 0
+dup_skipped = 0
+unrenderable_skipped = 0
 for p in flat:
     slug = p.get('slug') or p['name']
-    if slug in REDIRECTED:
+    if slug in seen_slugs:
+        dup_skipped += 1
+        continue
+    seen_slugs.add(slug)
+    if slug in EXCLUDED_SLUGS:
         skipped += 1
         continue
+    can_en = slug in RENDERABLE_EN
+    can_zh = slug in RENDERABLE_ZH
+    if not can_en and not can_zh:
+        unrenderable_skipped += 1
+        continue
     lm = plugin_lastmod(slug, p)
-    en = (f'/plugins/{slug}/', lm, 'monthly', '0.6')
-    zh = (f'/zh/plugins/{slug}/', lm, 'monthly', '0.5')
-    all_plugins.extend([en, zh])
-    # All live plugin detail pages are indexable again (EN + ZH).
-    idx_plugins.extend([en, zh])
+    if can_en:
+        en = (f'/plugins/{slug}/', lm, 'monthly', '0.6')
+        all_plugins.append(en)
+        idx_plugins.append(en)
+    if can_zh:
+        zh = (f'/zh/plugins/{slug}/', lm, 'monthly', '0.5')
+        all_plugins.append(zh)
+        idx_plugins.append(zh)
 
 # write pieces
 n_core = write_urlset(os.path.join(PUBLIC, 'sitemap-core.xml'), core)
@@ -184,15 +217,8 @@ open(os.path.join(PUBLIC, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join
 print(
     f'sitemap-index: core={n_core} blog={n_blog} plugins_indexable={len(idx_plugins)} '
     f'in {len(plugin_files)} files; bing_full={n_bing}; redirected_skipped={skipped} '
-    f'(slugs={len(REDIRECTED)})'
+    f'(slugs={len(REDIRECTED)}); dup_skipped={dup_skipped}; '
+    f'unrenderable_skipped={unrenderable_skipped}'
 )
 assert 'flowix' in REDIRECTED, 'flowix must be excluded via _redirects'
-
-
-# Keep Pages Function fallback map in sync for non-SSG plugin slugs (CF 20k file cap).
-import subprocess, sys
-try:
-    subprocess.check_call([sys.executable, os.path.join(os.path.dirname(__file__), 'gen-plugin-fallback.py')])
-except Exception as e:
-    print('gen-plugin-fallback skipped:', e)
 

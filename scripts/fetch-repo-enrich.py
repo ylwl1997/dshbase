@@ -16,6 +16,7 @@
   --slugs a,b,c  只富化这些 slug（优先 backlog / issue-ingest）。
 """
 import argparse
+import importlib.util
 import json
 import os
 import re
@@ -27,6 +28,23 @@ import urllib.request
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA = os.path.join(ROOT, "src", "data", "plugins.json")
 README_OUT = os.path.join(ROOT, "src", "data", "readmes.json")
+MAX_README_MD_CHARS = 80_000
+MAX_READMES_BYTES = 90 * 1024 * 1024  # Keep safely under GitHub's 100 MB hard file limit
+
+
+def _load_ssg_slugs(db):
+    """Only SSG plugin pages read src/data/readmes.json; Pages Functions do not."""
+    path = os.path.join(os.path.dirname(__file__), "gen-plugin-fallback.py")
+    spec = importlib.util.spec_from_file_location("gen_plugin_fallback", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    en_i, zh_i = mod.load_indexable()
+    slugs = set()
+    for items in db.values():
+        for p in items:
+            if mod.ssg_en(p, en_i) or mod.ssg_zh(p, zh_i):
+                slugs.add(p.get("slug") or p["name"])
+    return slugs
 API = "https://api.github.com"
 NPM = "https://registry.npmjs.org"
 
@@ -204,9 +222,27 @@ def to_html(md, repo=None, branch="main"):
     return f"<div class=\"readme-fallback\">{esc}</div>"
 
 
-def _flush(db, readmes):
+def _flush(db, readmes, ssg_slugs=None):
     json.dump(db, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump(readmes, open(README_OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if ssg_slugs is not None:
+        # Prune README entries for non-SSG plugins (never rendered; keeps file under GitHub 100 MB cap).
+        for k in list(readmes):
+            if k not in ssg_slugs:
+                del readmes[k]
+    raw = json.dumps(readmes, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    if len(raw) > MAX_READMES_BYTES:
+        # Safety trim: evict largest READMEs until under MAX_READMES_BYTES so git push never hits GH001.
+        by_size = sorted(
+            ((len((v.get("html") or "").encode("utf-8")), k) for k, v in readmes.items()),
+            reverse=True,
+        )
+        for _, k in by_size:
+            del readmes[k]
+            raw = json.dumps(readmes, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+            if len(raw) <= MAX_READMES_BYTES:
+                break
+    with open(README_OUT, "wb") as f:
+        f.write(raw)
 
 
 def _needs_enrich(p, readmes, force):
@@ -229,6 +265,7 @@ def main():
     args = ap.parse_args()
 
     db = json.load(open(DATA, encoding="utf-8"))
+    ssg_slugs = _load_ssg_slugs(db)
     readmes = {}
     if os.path.exists(README_OUT):
         readmes = json.load(open(README_OUT, encoding="utf-8"))
@@ -269,17 +306,20 @@ def main():
         p["repoOwner"] = repo.split("/")[0] if repo else (pkg.split("/")[0].lstrip("@") if "/" in pkg else "")
         p["_enriched"] = cur  # 即使无 README 也打标，避免永久重试
 
-        md = fetch_readme(repo, pkg)
+        slug = p.get("slug") or name
+        md = fetch_readme(repo, pkg) if slug in ssg_slugs else ""
         if md:
+            if len(md) > MAX_README_MD_CHARS:
+                md = md[:MAX_README_MD_CHARS]
             branch = detect_branch(repo) if repo else "main"
-            readmes[p["slug"]] = {"html": to_html(md, repo, branch), "updatedAt": p.get("updated", "")}
+            readmes[slug] = {"html": to_html(md, repo, branch), "updatedAt": p.get("updated", "")}
         done += 1
         print(f"[{i}/{len(queue)}] {name}: contrib={contrib} deps={dep_cnt} official={dep_off} readme={len(md)}", flush=True)
         if done % 40 == 0:
-            _flush(db, readmes)
+            _flush(db, readmes, ssg_slugs)
             print(f"  flushed ({done} new, readmes={len(readmes)})", flush=True)
 
-    _flush(db, readmes)
+    _flush(db, readmes, ssg_slugs)
     left = len([p for p in allp if _needs_enrich(p, readmes, False)])
     print(f"done: {done} plugins enriched, readmes={len(readmes)}, still_pending={left}")
 
