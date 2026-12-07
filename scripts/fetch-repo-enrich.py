@@ -231,16 +231,30 @@ def _flush(db, readmes, ssg_slugs=None):
                 del readmes[k]
     raw = json.dumps(readmes, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     if len(raw) > MAX_READMES_BYTES:
-        # Safety trim: evict largest READMEs until under MAX_READMES_BYTES so git push never hits GH001.
-        by_size = sorted(
-            ((len((v.get("html") or "").encode("utf-8")), k) for k, v in readmes.items()),
-            reverse=True,
-        )
-        for _, k in by_size:
+        # Safety trim: evict largest READMEs in O(1)/key until under MAX_READMES_BYTES so git push never hits GH001.
+        entry_sizes = [
+            (
+                len(json.dumps(k, ensure_ascii=False).encode("utf-8"))
+                + len(json.dumps(v, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+                + 2,
+                k,
+            )
+            for k, v in readmes.items()
+        ]
+        entry_sizes.sort(reverse=True)
+        est_bytes = len(raw)
+        idx = 0
+        while est_bytes > MAX_READMES_BYTES and idx < len(entry_sizes):
+            sz, k = entry_sizes[idx]
+            idx += 1
+            del readmes[k]
+            est_bytes -= sz
+        raw = json.dumps(readmes, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        while len(raw) > MAX_READMES_BYTES and idx < len(entry_sizes):
+            _, k = entry_sizes[idx]
+            idx += 1
             del readmes[k]
             raw = json.dumps(readmes, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-            if len(raw) <= MAX_READMES_BYTES:
-                break
     with open(README_OUT, "wb") as f:
         f.write(raw)
 

@@ -42,7 +42,7 @@ const gArea = `${gPadL},${GH - gPadB} ${gLine} ${GW - gPadR},${GH - gPadB}`;
 // big tabs: hot (top stars) + new (recently added)
 const hotPlugins = [...all].sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0)).slice(0, 60);
 const newPlugins = [...all].sort((a, b) => (b.added || '').localeCompare(a.added || '')).slice(0, 60);
-const PAGE_SIZE = 100;
+const PAGE_SIZE = 500;
 const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 const page1Url = `/plugins/directory/page/1/`;
 
@@ -175,7 +175,7 @@ const COLORS = ['#4D6BFE', '#7c8cf8', '#8b5cf6', '#a78bfa', '#6366f1', '#93c5fd'
     </div>
     <div id="catalog-hub" class="catalog-hub" style="margin-top:28px">
       <h2 style="font-size:20px;margin-bottom:10px">Browse the full catalog</h2>
-      <p class="muted" style="margin-bottom:14px">The directory hub keeps hot and new lists small. The full {total.toLocaleString('en-US')} plugins are split into {totalPages} pages of 100.</p>
+      <p class="muted" style="margin-bottom:14px">The directory hub keeps hot and new lists small. The full {total.toLocaleString('en-US')} plugins are split into {totalPages} pages of {PAGE_SIZE}.</p>
       <p style="margin-bottom:18px"><a class="btn btn-primary" href={page1Url}>Browse all plugins (page 1) →</a></p>
       <div class="cat-nav" style="margin-bottom:12px">
         {catOrder.map((cat) => (

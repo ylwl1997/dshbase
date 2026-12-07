@@ -4,7 +4,7 @@ import Base from '../../../../layouts/Base.astro';
 import PluginCard from '../../../../components/PluginCard.astro';
 import plugins from '../../../../data/plugins.json';
 
-export const PAGE_SIZE = 100;
+export const PAGE_SIZE = 500;
 
 const sortByStars = (a, b) => (b.stars ?? 0) - (a.stars ?? 0);
 const flat = Object.values(plugins).flat().sort(sortByStars);
