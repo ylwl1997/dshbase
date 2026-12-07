@@ -246,18 +246,18 @@
   ]
  },
  {
-  "github": "denial123789",
-  "avatar": "https://avatars.githubusercontent.com/u/269935157?v=4",
+  "github": "Ethereal-Space-one",
+  "avatar": "https://avatars.githubusercontent.com/u/198331152?v=4",
   "plugins": [
    {
-    "name": "@sandbaseai/dsh-plugin-store",
-    "slug": "sandbaseai-dsh-plugin-store",
+    "name": "@Ethereal-Space-one/code2kb-agent-toolkit",
+    "slug": "code2kb-agent-toolkit-ethereal-space-one",
     "npm": false,
     "pkg": ""
    },
    {
-    "name": "sandbase-harness",
-    "slug": "sandbase-harness",
+    "name": "@Ethereal-Space-one/long-task-runbook",
+    "slug": "long-task-runbook-ethereal-space-one",
     "npm": false,
     "pkg": ""
    }
@@ -336,6 +336,24 @@
   ]
  },
  {
+  "github": "LinXueyuanStdio",
+  "avatar": "https://avatars.githubusercontent.com/u/23211526?v=4",
+  "plugins": [
+   {
+    "name": "@LinXueyuanStdio/dsh-git",
+    "slug": "dsh-git-13",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "awesome-dsh-plugin",
+    "slug": "awesome-dsh-plugin",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "mantonlove",
   "avatar": "https://avatars.githubusercontent.com/u/257443160?v=4",
   "plugins": [
@@ -390,24 +408,6 @@
   ]
  },
  {
-  "github": "Nikodem5",
-  "avatar": "https://avatars.githubusercontent.com/u/94792326?v=4",
-  "plugins": [
-   {
-    "name": "@nikodem5/dsh-code-editor",
-    "slug": "nikodem5-dsh-code-editor",
-    "npm": true,
-    "pkg": "@nikodem5/dsh-code-editor"
-   },
-   {
-    "name": "@nikodem5/dsh-web-terminal",
-    "slug": "nikodem5-dsh-web-terminal",
-    "npm": true,
-    "pkg": "@nikodem5/dsh-web-terminal"
-   }
-  ]
- },
- {
   "github": "PolinniZhong",
   "avatar": "https://avatars.githubusercontent.com/u/260301152?v=4",
   "plugins": [
@@ -444,6 +444,24 @@
   ]
  },
  {
+  "github": "revive123456",
+  "avatar": "https://avatars.githubusercontent.com/u/264570768?v=4",
+  "plugins": [
+   {
+    "name": "@revive123456/dsh-project-console",
+    "slug": "dsh-project-console",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "dsh-obsidian-notes",
+    "slug": "dsh-obsidian-notes",
+    "npm": true,
+    "pkg": "dsh-obsidian-notes"
+   }
+  ]
+ },
+ {
   "github": "sakikoTGW",
   "avatar": "https://avatars.githubusercontent.com/u/247183209?v=4",
   "plugins": [
@@ -458,24 +476,6 @@
     "slug": "pack-agent-dsh",
     "npm": true,
     "pkg": "@sakikotgw/pack-agent-dsh"
-   }
-  ]
- },
- {
-  "github": "Starlit-Sky-code",
-  "avatar": "https://avatars.githubusercontent.com/u/263146998?v=4",
-  "plugins": [
-   {
-    "name": "dsh-plugin-recipe",
-    "slug": "dsh-plugin-recipe",
-    "npm": false,
-    "pkg": ""
-   },
-   {
-    "name": "dsh-plugin-trim",
-    "slug": "dsh-plugin-trim",
-    "npm": false,
-    "pkg": ""
    }
   ]
  },
@@ -512,6 +512,42 @@
     "slug": "thinking-level-override",
     "npm": false,
     "pkg": ""
+   }
+  ]
+ },
+ {
+  "github": "vacum972",
+  "avatar": "https://avatars.githubusercontent.com/u/219677025?v=4",
+  "plugins": [
+   {
+    "name": "@vacum972/dsh-page-translate",
+    "slug": "dsh-page-translate",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "@vacum972/dsh-usage-billing",
+    "slug": "vacum972-dsh-usage-billing",
+    "npm": true,
+    "pkg": "@vacum972/dsh-usage-billing"
+   }
+  ]
+ },
+ {
+  "github": "vlgalib",
+  "avatar": "https://avatars.githubusercontent.com/u/72434411?v=4",
+  "plugins": [
+   {
+    "name": "@HiAi-gg/docsmint",
+    "slug": "docsmint",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "@hiai-gg/dsh-docsmint",
+    "slug": "dsh-docsmint",
+    "npm": true,
+    "pkg": "@hiai-gg/dsh-docsmint"
    }
   ]
  },
@@ -678,6 +714,18 @@
   ]
  },
  {
+  "github": "alst123",
+  "avatar": "https://avatars.githubusercontent.com/u/49244371?v=4",
+  "plugins": [
+   {
+    "name": "@alst123/dsh-session-delete",
+    "slug": "dsh-session-delete-79",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "angel291592",
   "avatar": "https://avatars.githubusercontent.com/u/206995683?v=4",
   "plugins": [
@@ -804,6 +852,18 @@
    {
     "name": "dsh-sticky-notes",
     "slug": "dsh-sticky-notes",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
+  "github": "chddydwd",
+  "avatar": "https://avatars.githubusercontent.com/u/353316224?v=4",
+  "plugins": [
+   {
+    "name": "@chddydwd/dsh-eye",
+    "slug": "dsh-eye-2",
     "npm": false,
     "pkg": ""
    }
@@ -1050,6 +1110,18 @@
   ]
  },
  {
+  "github": "fxm124578",
+  "avatar": "https://avatars.githubusercontent.com/u/142074849?v=4",
+  "plugins": [
+   {
+    "name": "@fxm124578/dsh-auto-send",
+    "slug": "dsh-auto-send-fxm124578",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "GuihaiHU",
   "avatar": "https://avatars.githubusercontent.com/u/3085435?v=4",
   "plugins": [
@@ -1190,6 +1262,18 @@
     "slug": "dsh-goodmemory",
     "npm": true,
     "pkg": "dsh-goodmemory"
+   }
+  ]
+ },
+ {
+  "github": "hoyyang",
+  "avatar": "https://avatars.githubusercontent.com/u/54576066?v=4",
+  "plugins": [
+   {
+    "name": "@hoyyang/dsh-project-manager",
+    "slug": "dsh-project-manager-3",
+    "npm": true,
+    "pkg": "dsh-project-manager"
    }
   ]
  },
@@ -1356,6 +1440,30 @@
    {
     "name": "dhs-theme-plugin",
     "slug": "dhs-theme-plugin",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
+  "github": "ksolodev",
+  "avatar": "https://avatars.githubusercontent.com/u/168836517?v=4",
+  "plugins": [
+   {
+    "name": "@ksolodev/dsh-artel",
+    "slug": "dsh-artel",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
+  "github": "kuugakw",
+  "avatar": "https://avatars.githubusercontent.com/u/63337533?v=4",
+  "plugins": [
+   {
+    "name": "@kuugakw/dsh-ai-for-memory",
+    "slug": "dsh-ai-for-memory",
     "npm": false,
     "pkg": ""
    }
@@ -1566,6 +1674,18 @@
   ]
  },
  {
+  "github": "Nikodem5",
+  "avatar": "https://avatars.githubusercontent.com/u/94792326?v=4",
+  "plugins": [
+   {
+    "name": "@nikodem5/dsh-web-terminal",
+    "slug": "nikodem5-dsh-web-terminal",
+    "npm": true,
+    "pkg": "@nikodem5/dsh-web-terminal"
+   }
+  ]
+ },
+ {
   "github": "nishuoyang",
   "avatar": "https://avatars.githubusercontent.com/u/184843835?v=4",
   "plugins": [
@@ -1686,18 +1806,6 @@
   ]
  },
  {
-  "github": "revive123456",
-  "avatar": "https://avatars.githubusercontent.com/u/264570768?v=4",
-  "plugins": [
-   {
-    "name": "dsh-obsidian-notes",
-    "slug": "dsh-obsidian-notes",
-    "npm": true,
-    "pkg": "dsh-obsidian-notes"
-   }
-  ]
- },
- {
   "github": "saya-ch",
   "avatar": "https://avatars.githubusercontent.com/u/225364157?v=4",
   "plugins": [
@@ -1790,6 +1898,18 @@
     "slug": "dsh-codex-tools",
     "npm": true,
     "pkg": "dsh-codex-tools"
+   }
+  ]
+ },
+ {
+  "github": "Starlit-Sky-code",
+  "avatar": "https://avatars.githubusercontent.com/u/263146998?v=4",
+  "plugins": [
+   {
+    "name": "dsh-plugin-trim",
+    "slug": "dsh-plugin-trim",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
@@ -1890,30 +2010,6 @@
   ]
  },
  {
-  "github": "vacum972",
-  "avatar": "https://avatars.githubusercontent.com/u/219677025?v=4",
-  "plugins": [
-   {
-    "name": "@vacum972/dsh-usage-billing",
-    "slug": "vacum972-dsh-usage-billing",
-    "npm": true,
-    "pkg": "@vacum972/dsh-usage-billing"
-   }
-  ]
- },
- {
-  "github": "vlgalib",
-  "avatar": "https://avatars.githubusercontent.com/u/72434411?v=4",
-  "plugins": [
-   {
-    "name": "@hiai-gg/dsh-docsmint",
-    "slug": "dsh-docsmint",
-    "npm": true,
-    "pkg": "@hiai-gg/dsh-docsmint"
-   }
-  ]
- },
- {
   "github": "void2anything",
   "avatar": "https://avatars.githubusercontent.com/u/6897567?v=4",
   "plugins": [
@@ -1922,6 +2018,18 @@
     "slug": "dsh-qingagent",
     "npm": true,
     "pkg": "dsh-qingagent"
+   }
+  ]
+ },
+ {
+  "github": "wagalicn",
+  "avatar": "https://avatars.githubusercontent.com/u/55154768?v=4",
+  "plugins": [
+   {
+    "name": "@wagalicn/dsh-provider-proxy",
+    "slug": "dsh-provider-proxy-4",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
@@ -1974,6 +2082,18 @@
   ]
  },
  {
+  "github": "winlin926",
+  "avatar": "https://avatars.githubusercontent.com/u/160006813?v=4",
+  "plugins": [
+   {
+    "name": "@winlin926/dsh-carry",
+    "slug": "dsh-carry",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "WLX2007",
   "avatar": "https://avatars.githubusercontent.com/u/140959173?v=4",
   "plugins": [
@@ -1982,6 +2102,18 @@
     "slug": "wulongxi-dsh-skills-hub",
     "npm": true,
     "pkg": "@wulongxi/dsh-skills-hub"
+   }
+  ]
+ },
+ {
+  "github": "wssdll",
+  "avatar": "https://avatars.githubusercontent.com/u/12515588?v=4",
+  "plugins": [
+   {
+    "name": "@wssdll/dsh-chat-preset",
+    "slug": "dsh-chat-preset-5",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
@@ -2082,6 +2214,18 @@
   ]
  },
  {
+  "github": "YinkaiYu",
+  "avatar": "https://avatars.githubusercontent.com/u/104674783?v=4",
+  "plugins": [
+   {
+    "name": "@YinkaiYu/chat-in-dsh",
+    "slug": "chat-in-dsh",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "YOGEMOW",
   "avatar": "https://avatars.githubusercontent.com/u/103344974?v=4",
   "plugins": [
@@ -2174,6 +2318,18 @@
     "slug": "dsh-plugin-upgrader",
     "npm": true,
     "pkg": "dsh-plugin-upgrader"
+   }
+  ]
+ },
+ {
+  "github": "zz12hui",
+  "avatar": "https://avatars.githubusercontent.com/u/19882457?v=4",
+  "plugins": [
+   {
+    "name": "@zz12hui/dsh-radar",
+    "slug": "dsh-radar",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
