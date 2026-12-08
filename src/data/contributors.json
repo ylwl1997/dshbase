@@ -78,6 +78,30 @@
   ]
  },
  {
+  "github": "Ethereal-Space-one",
+  "avatar": "https://avatars.githubusercontent.com/u/198331152?v=4",
+  "plugins": [
+   {
+    "name": "@Ethereal-Space-one/agent-progress-wiki",
+    "slug": "agent-progress-wiki-ethereal-space-one",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "@Ethereal-Space-one/code2kb-agent-toolkit",
+    "slug": "code2kb-agent-toolkit-ethereal-space-one",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "@Ethereal-Space-one/long-task-runbook",
+    "slug": "long-task-runbook-ethereal-space-one",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "nan1010082085",
   "avatar": "https://avatars.githubusercontent.com/u/26052449?v=4",
   "plugins": [
@@ -240,24 +264,6 @@
    {
     "name": "dsh-web-open",
     "slug": "dsh-web-open",
-    "npm": false,
-    "pkg": ""
-   }
-  ]
- },
- {
-  "github": "Ethereal-Space-one",
-  "avatar": "https://avatars.githubusercontent.com/u/198331152?v=4",
-  "plugins": [
-   {
-    "name": "@Ethereal-Space-one/code2kb-agent-toolkit",
-    "slug": "code2kb-agent-toolkit-ethereal-space-one",
-    "npm": false,
-    "pkg": ""
-   },
-   {
-    "name": "@Ethereal-Space-one/long-task-runbook",
-    "slug": "long-task-runbook-ethereal-space-one",
     "npm": false,
     "pkg": ""
    }
