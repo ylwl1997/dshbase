@@ -102,6 +102,30 @@
   ]
  },
  {
+  "github": "mhlywxl",
+  "avatar": "https://avatars.githubusercontent.com/u/8207774?v=4",
+  "plugins": [
+   {
+    "name": "@mhlywxl/dsh-think-effort",
+    "slug": "dsh-think-effort-mhlywxl",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "dsh-coding-sound",
+    "slug": "dsh-coding-sound",
+    "npm": true,
+    "pkg": "dsh-coding-sound"
+   },
+   {
+    "name": "dsh-split-workspace",
+    "slug": "dsh-split-workspace",
+    "npm": true,
+    "pkg": "dsh-split-workspace"
+   }
+  ]
+ },
+ {
   "github": "nan1010082085",
   "avatar": "https://avatars.githubusercontent.com/u/26052449?v=4",
   "plugins": [
@@ -392,24 +416,6 @@
     "slug": "dsh-windows-ocr",
     "npm": true,
     "pkg": "@maxwell-feng/dsh-windows-ocr"
-   }
-  ]
- },
- {
-  "github": "mhlywxl",
-  "avatar": "https://avatars.githubusercontent.com/u/8207774?v=4",
-  "plugins": [
-   {
-    "name": "dsh-coding-sound",
-    "slug": "dsh-coding-sound",
-    "npm": true,
-    "pkg": "dsh-coding-sound"
-   },
-   {
-    "name": "dsh-split-workspace",
-    "slug": "dsh-split-workspace",
-    "npm": true,
-    "pkg": "dsh-split-workspace"
    }
   ]
  },
@@ -1488,6 +1494,18 @@
   ]
  },
  {
+  "github": "leliu",
+  "avatar": "https://avatars.githubusercontent.com/u/4690322?v=4",
+  "plugins": [
+   {
+    "name": "@leliu/dsh-sidechat-plus",
+    "slug": "dsh-sidechat-plus-leliu",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "linconz",
   "avatar": "https://avatars.githubusercontent.com/u/2417911?v=4",
   "plugins": [
@@ -1656,6 +1674,18 @@
   ]
  },
  {
+  "github": "mimierZBL",
+  "avatar": "https://avatars.githubusercontent.com/u/329310403?v=4",
+  "plugins": [
+   {
+    "name": "@mimierZBL/dsh-costline",
+    "slug": "dsh-costline-mimierzbl",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "moyu-good",
   "avatar": "https://avatars.githubusercontent.com/u/215337401?v=4",
   "plugins": [
@@ -1758,6 +1788,18 @@
    {
     "name": "dsh-workspace-mover",
     "slug": "dsh-workspace-mover",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
+  "github": "q2560080107",
+  "avatar": "https://avatars.githubusercontent.com/u/60076947?v=4",
+  "plugins": [
+   {
+    "name": "@q2560080107/auto-effort",
+    "slug": "auto-effort-q2560080107",
     "npm": false,
     "pkg": ""
    }
