@@ -492,6 +492,24 @@
   ]
  },
  {
+  "github": "Starlit-Sky-code",
+  "avatar": "https://avatars.githubusercontent.com/u/263146998?v=4",
+  "plugins": [
+   {
+    "name": "@Starlit-Sky-code/dsh-experience-optimizer",
+    "slug": "dsh-experience-optimizer",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "dsh-plugin-trim",
+    "slug": "dsh-plugin-trim",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "Stmol",
   "avatar": "https://avatars.githubusercontent.com/u/740892?v=4",
   "plugins": [
@@ -1962,18 +1980,6 @@
   ]
  },
  {
-  "github": "Starlit-Sky-code",
-  "avatar": "https://avatars.githubusercontent.com/u/263146998?v=4",
-  "plugins": [
-   {
-    "name": "dsh-plugin-trim",
-    "slug": "dsh-plugin-trim",
-    "npm": false,
-    "pkg": ""
-   }
-  ]
- },
- {
   "github": "StarRob1n",
   "avatar": "https://avatars.githubusercontent.com/u/198976119?v=4",
   "plugins": [
@@ -2054,6 +2060,18 @@
     "slug": "dsh-persist",
     "npm": true,
     "pkg": "dsh-persist"
+   }
+  ]
+ },
+ {
+  "github": "truemoroz",
+  "avatar": "https://avatars.githubusercontent.com/u/30230280?v=4",
+  "plugins": [
+   {
+    "name": "@truemoroz/dsh-orchestrator-preset",
+    "slug": "dsh-orchestrator-preset-truemoroz",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
