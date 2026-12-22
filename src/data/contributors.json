@@ -102,6 +102,30 @@
   ]
  },
  {
+  "github": "LinXueyuanStdio",
+  "avatar": "https://avatars.githubusercontent.com/u/23211526?v=4",
+  "plugins": [
+   {
+    "name": "@LinXueyuanStdio/dsh-git",
+    "slug": "dsh-git-13",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "@LinXueyuanStdio/dsh-invest",
+    "slug": "dsh-invest-linxueyuanstdio",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "awesome-dsh-plugin",
+    "slug": "awesome-dsh-plugin",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "mhlywxl",
   "avatar": "https://avatars.githubusercontent.com/u/8207774?v=4",
   "plugins": [
@@ -366,24 +390,6 @@
   ]
  },
  {
-  "github": "LinXueyuanStdio",
-  "avatar": "https://avatars.githubusercontent.com/u/23211526?v=4",
-  "plugins": [
-   {
-    "name": "@LinXueyuanStdio/dsh-git",
-    "slug": "dsh-git-13",
-    "npm": false,
-    "pkg": ""
-   },
-   {
-    "name": "awesome-dsh-plugin",
-    "slug": "awesome-dsh-plugin",
-    "npm": false,
-    "pkg": ""
-   }
-  ]
- },
- {
   "github": "mantonlove",
   "avatar": "https://avatars.githubusercontent.com/u/257443160?v=4",
   "plugins": [
@@ -416,6 +422,24 @@
     "slug": "dsh-windows-ocr",
     "npm": true,
     "pkg": "@maxwell-feng/dsh-windows-ocr"
+   }
+  ]
+ },
+ {
+  "github": "Pabears",
+  "avatar": "https://avatars.githubusercontent.com/u/13316344?v=4",
+  "plugins": [
+   {
+    "name": "@Pabears/domain-ontology-generator",
+    "slug": "domain-ontology-generator-pabears",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "@Pabears/software-phase-theory",
+    "slug": "software-phase-theory",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
@@ -1392,6 +1416,18 @@
   ]
  },
  {
+  "github": "Jacker-Soh",
+  "avatar": "https://avatars.githubusercontent.com/u/226975763?v=4",
+  "plugins": [
+   {
+    "name": "dsh-connect-sensetime",
+    "slug": "dsh-connect-sensetime",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "jansen-66",
   "avatar": "https://avatars.githubusercontent.com/u/271416944?v=4",
   "plugins": [
@@ -1788,18 +1824,6 @@
   ]
  },
  {
-  "github": "Pabears",
-  "avatar": "https://avatars.githubusercontent.com/u/13316344?v=4",
-  "plugins": [
-   {
-    "name": "@Pabears/software-phase-theory",
-    "slug": "software-phase-theory",
-    "npm": false,
-    "pkg": ""
-   }
-  ]
- },
- {
   "github": "PerryLink",
   "avatar": "https://avatars.githubusercontent.com/u/255665900?v=4",
   "plugins": [
@@ -2070,18 +2094,6 @@
    {
     "name": "@truemoroz/dsh-orchestrator-preset",
     "slug": "dsh-orchestrator-preset-truemoroz",
-    "npm": false,
-    "pkg": ""
-   }
-  ]
- },
- {
-  "github": "uia040808-design",
-  "avatar": "https://avatars.githubusercontent.com/u/226975763?v=4",
-  "plugins": [
-   {
-    "name": "dsh-connect-sensetime",
-    "slug": "dsh-connect-sensetime",
     "npm": false,
     "pkg": ""
    }
