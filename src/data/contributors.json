@@ -606,6 +606,24 @@
   ]
  },
  {
+  "github": "wagalicn",
+  "avatar": "https://avatars.githubusercontent.com/u/55154768?v=4",
+  "plugins": [
+   {
+    "name": "@wagalicn/dsh-provider-proxy",
+    "slug": "dsh-provider-proxy-4",
+    "npm": false,
+    "pkg": ""
+   },
+   {
+    "name": "dsh-mcp-connector",
+    "slug": "dsh-mcp-connector",
+    "npm": true,
+    "pkg": "dsh-mcp-connector"
+   }
+  ]
+ },
+ {
   "github": "xiehuan123",
   "avatar": "https://avatars.githubusercontent.com/u/82025141?v=4",
   "plugins": [
@@ -2112,18 +2130,6 @@
   ]
  },
  {
-  "github": "wagalicn",
-  "avatar": "https://avatars.githubusercontent.com/u/55154768?v=4",
-  "plugins": [
-   {
-    "name": "@wagalicn/dsh-provider-proxy",
-    "slug": "dsh-provider-proxy-4",
-    "npm": false,
-    "pkg": ""
-   }
-  ]
- },
- {
   "github": "Walvez",
   "avatar": "https://avatars.githubusercontent.com/u/93713668?v=4",
   "plugins": [
@@ -2132,6 +2138,18 @@
     "slug": "dsh-codex-sync",
     "npm": true,
     "pkg": "dsh-codex-sync"
+   }
+  ]
+ },
+ {
+  "github": "Wang993",
+  "avatar": "https://avatars.githubusercontent.com/u/47165267?v=4",
+  "plugins": [
+   {
+    "name": "@Wang993/DSH_OrganizeFilesInTheSameWorkspace",
+    "slug": "dsh-organizefilesinthesameworkspace",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
@@ -2274,6 +2292,18 @@
    {
     "name": "dsh-enter-swap",
     "slug": "dsh-enter-swap-2",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
+  "github": "xyh892",
+  "avatar": "https://avatars.githubusercontent.com/u/185443592?v=4",
+  "plugins": [
+   {
+    "name": "@xyh892/dsh-better-team",
+    "slug": "xyh892-dsh-better-team",
     "npm": false,
     "pkg": ""
    }
