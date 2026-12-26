@@ -315909,6 +315909,442 @@
    "depsOfficial": 1,
    "repoOwner": "ggyqjm",
    "_enriched": "|"
+  },
+  {
+   "name": "@Chenqiaofou/dsh-crossover",
+   "url": "https://github.com/chenqiaofou/dsh-crossover",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "I fixed AI breaking my files: a DeepSeek Harness plugin with an Undo button on every answer that changes files. Also",
+   "desc_en": "I fixed AI breaking my files: a DeepSeek Harness plugin with an Undo button on every answer that changes files. Also",
+   "desc_zh": "",
+   "stars": 3,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "chenqiaofou-dsh-crossover",
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chenqiaofou",
+   "_enriched": "|"
+  },
+  {
+   "name": "@orca-not-a-whale/dsh-ops-rc4-compat",
+   "url": "https://github.com/orca-not-a-whale/dsh-ops-rc4-compat",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "DSH 0.3.0-rc.4 的 dsh-ops 兼容补丁：0.5.9 已在 GitHub Release 修好但 npm latest 还是 0.5.8 —— 一键从 Release 装 0.5.9（含 SHA256 校验）。国人开发",
+   "desc_en": "DSH 0.3.0-rc.4 的 dsh-ops 兼容补丁：0.5.9 已在 GitHub Release 修好但 npm latest 还是 0.5.8 —— 一键从 Release 装 0.5.9（含 SHA256 校验）。国人开发",
+   "desc_zh": "",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "GitHub integration"
+   ],
+   "trust": "Unrated",
+   "slug": "dsh-ops-rc4-compat-orca-not-a-whale",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "orca-not-a-whale",
+   "_enriched": "|"
+  },
+  {
+   "name": "@znnnnc/dsh-ab",
+   "url": "https://github.com/znnnnc/dsh-ab",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "A/B compare your agent skills, prompts and configs locally: same tasks, pass rate / time / tokens / cost in one card.",
+   "desc_en": "A/B compare your agent skills, prompts and configs locally: same tasks, pass rate / time / tokens / cost in one card.",
+   "desc_zh": "",
+   "stars": 1,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "dsh-ab-znnnnc",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "znnnnc",
+   "_enriched": "|"
+  },
+  {
+   "name": "@chendefan/dsh-conversation-typography",
+   "url": "https://github.com/chendefan/dsh-conversation-typography",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Conversation typography plugin for DeepSeek Harness: automatic reply typography with a single setting for conversation",
+   "desc_en": "Conversation typography plugin for DeepSeek Harness: automatic reply typography with a single setting for conversation",
+   "desc_zh": "",
+   "stars": 1,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "chendefan-dsh-conversation-typography",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "chendefan",
+   "_enriched": "|"
+  },
+  {
+   "name": "@xian-yu-zhao/dsh-stop-all",
+   "url": "https://github.com/xian-yu-zhao/dsh-stop-all",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Stop-all for DeepSeek Harness: one click stops the whole conversation tree (main turn + subagents at any depth + their",
+   "desc_en": "Stop-all for DeepSeek Harness: one click stops the whole conversation tree (main turn + subagents at any depth + their",
+   "desc_zh": "",
+   "stars": 1,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "xian-yu-zhao-dsh-stop-all",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xian-yu-zhao",
+   "_enriched": "|"
+  },
+  {
+   "name": "@xian-yu-zhao/dsh-team-deliveries",
+   "url": "https://github.com/xian-yu-zhao/dsh-team-deliveries",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Result-aware team cleanup for DeepSeek Harness: an outcome view of the subagent tree whose records survive restarts,",
+   "desc_en": "Result-aware team cleanup for DeepSeek Harness: an outcome view of the subagent tree whose records survive restarts,",
+   "desc_zh": "",
+   "stars": 1,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Agent orchestration"
+   ],
+   "trust": "Unrated",
+   "slug": "xian-yu-zhao-dsh-team-deliveries",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xian-yu-zhao",
+   "_enriched": "|"
+  },
+  {
+   "name": "@DamonYanglong/mistcedar",
+   "url": "https://github.com/damonyanglong/mistcedar",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "雾杉 · MistCedar | 用本地 Markdown 保存偏好、纠正和经验，让 DeepSeek Harness、Claude Code 和 Codex 共用跨会话记忆。",
+   "desc_en": "雾杉 · MistCedar | 用本地 Markdown 保存偏好、纠正和经验，让 DeepSeek Harness、Claude Code 和 Codex 共用跨会话记忆。",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Memory"
+   ],
+   "trust": "Unrated",
+   "slug": "damonyanglong-mistcedar",
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 3,
+   "depsOfficial": 0,
+   "repoOwner": "damonyanglong",
+   "_enriched": "|"
+  },
+  {
+   "name": "@quseit-ai/dsh-bundle-qbuilder",
+   "url": "https://github.com/quseit-ai/dsh-bundle-qbuilder",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Quseit DSH plugins: skill store, AgentSpace & skill studio for DeepSeek Harness (dsh-quseit-agent)",
+   "desc_en": "Quseit DSH plugins: skill store, AgentSpace & skill studio for DeepSeek Harness (dsh-quseit-agent)",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "quseit-ai-dsh-bundle-qbuilder",
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "quseit-ai",
+   "_enriched": "|"
+  },
+  {
+   "name": "@iibyteCoder/dsh-plugins",
+   "url": "https://github.com/iibytecoder/dsh-plugins",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Personal DeepSeek Harness plugins",
+   "desc_en": "Personal DeepSeek Harness plugins",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "iibytecoder-dsh-plugins",
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "iibytecoder",
+   "_enriched": "|"
+  },
+  {
+   "name": "@A-pei-lun/intelligent-ui",
+   "url": "https://github.com/a-pei-lun/intelligent-ui",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Interactive declarative views (18 client-side components) for DeepSeek Harness (DSH)",
+   "desc_en": "Interactive declarative views (18 client-side components) for DeepSeek Harness (DSH)",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "a-pei-lun-intelligent-ui",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "a-pei-lun",
+   "_enriched": "|"
+  },
+  {
+   "name": "@PerryLink/dshdev",
+   "url": "https://github.com/perrylink/dshdev",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Zero-dependency developer CLI for DeepSeek Harness plugins: preflight checks and the legacy toolchain migration map",
+   "desc_en": "Zero-dependency developer CLI for DeepSeek Harness plugins: preflight checks and the legacy toolchain migration map",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Terminal / Shell"
+   ],
+   "trust": "Unrated",
+   "slug": "perrylink-dshdev",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "perrylink",
+   "_enriched": "|"
+  },
+  {
+   "name": "@BassYes/dsh-vercel-gateway",
+   "url": "https://github.com/bassyes/dsh-vercel-gateway",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Vercel AI Gateway plugin for DeepSeek Harness: team model eligibility, Web settings, budgets and local usage ledger",
+   "desc_en": "Vercel AI Gateway plugin for DeepSeek Harness: team model eligibility, Web settings, budgets and local usage ledger",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Web search"
+   ],
+   "trust": "Unrated",
+   "slug": "bassyes-dsh-vercel-gateway",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "bassyes",
+   "_enriched": "|"
+  },
+  {
+   "name": "@Ginorva/dsh-inline-ask",
+   "url": "https://github.com/ginorva/dsh-inline-ask",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Isolated side-ask drawer per chat in DeepSeek Harness: ask about code blocks (with line-range selection) or highlighted",
+   "desc_en": "Isolated side-ask drawer per chat in DeepSeek Harness: ask about code blocks (with line-range selection) or highlighted",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "ginorva-dsh-inline-ask",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ginorva",
+   "_enriched": "|"
+  },
+  {
+   "name": "@Ginorva/memledger",
+   "url": "https://github.com/ginorva/memledger",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Get faster, more accurate AI coding answers with fewer regressions (DSH, Claude Code, Codex, Cursor, WorkBuddy).",
+   "desc_en": "Get faster, more accurate AI coding answers with fewer regressions (DSH, Claude Code, Codex, Cursor, WorkBuddy).",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "GitHub integration",
+    "Memory"
+   ],
+   "trust": "Unrated",
+   "slug": "ginorva-memledger",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ginorva",
+   "_enriched": "|"
+  },
+  {
+   "name": "@wowguoqing/dsh-plugin-remover",
+   "url": "https://github.com/wowguoqing/dsh-plugin-remover",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Delete a DSH conversation together with the files it produced or read, its subagent conversations, and unreferenced",
+   "desc_en": "Delete a DSH conversation together with the files it produced or read, its subagent conversations, and unreferenced",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "File",
+    "Agent orchestration"
+   ],
+   "trust": "Unrated",
+   "slug": "wowguoqing-dsh-plugin-remover",
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wowguoqing",
+   "_enriched": "|"
   }
  ],
  "AI Models": [
@@ -509751,7 +510187,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-better-workbench",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 3,
+   "repoOwner": "omdsh-dev",
+   "_enriched": "|"
   },
   {
    "name": "dsh-nazuna-wallpaper-engine",
@@ -509776,7 +510217,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-nazuna-wallpaper-engine",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 7,
+   "depsOfficial": 4,
+   "repoOwner": "yangcanbin31-coder",
+   "_enriched": "|"
   },
   {
    "name": "dsh-imagegen",
@@ -509802,7 +510248,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-imagegen-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "little-traincar",
+   "_enriched": "|"
   },
   {
    "name": "dsh-quick-replies",
@@ -509825,7 +510276,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-quick-replies",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 4,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "idoall",
+   "_enriched": "|"
   },
   {
    "name": "dsh-cooldown-retry",
@@ -509848,7 +510304,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-cooldown-retry",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "dboycht",
+   "_enriched": "|"
   },
   {
    "name": "dsh-brand",
@@ -509871,7 +510332,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-brand",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "advance-lion",
+   "_enriched": "|"
   },
   {
    "name": "DSH-Metafolder-Plugin",
@@ -509896,7 +510362,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-metafolder-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "manoloremiddi",
+   "_enriched": "|"
   },
   {
    "name": "dsh-chat-avatar",
@@ -509919,7 +510390,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-chat-avatar",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "rabbit-bot-no-002",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-background",
@@ -509947,7 +510423,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-ui-background-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "it-kxw",
+   "_enriched": "|"
   },
   {
    "name": "dsh-auto-fold",
@@ -509970,7 +510451,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-auto-fold",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "zhengmz",
+   "_enriched": "|"
   },
   {
    "name": "plugins-site",
@@ -509993,7 +510479,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "plugins-site",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wyr-233",
+   "_enriched": "|"
   },
   {
    "name": "dsh-survival-mode",
@@ -510018,7 +510509,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-survival-mode-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "x1a0ban",
+   "_enriched": "|"
   },
   {
    "name": "dsh-select-quote",
@@ -510041,7 +510537,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-select-quote",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "latte03",
+   "_enriched": "|"
   },
   {
    "name": "dsh-hu-tao-skin",
@@ -510067,7 +510568,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-hu-tao-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mistyrain-field",
+   "_enriched": "|"
   },
   {
    "name": "dsh-pixelwhale",
@@ -510090,7 +510596,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-pixelwhale",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lkrain821",
+   "_enriched": "|"
   },
   {
    "name": "dsh-node-accent",
@@ -510115,7 +510626,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-node-accent",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 10,
+   "depsOfficial": 9,
+   "repoOwner": "azazo1",
+   "_enriched": "|"
   },
   {
    "name": "Toolfolk-for-DSH",
@@ -510140,7 +510656,12 @@
    ],
    "trust": "Gold",
    "slug": "toolfolk-for-dsh",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zkl22492-star",
+   "_enriched": "|"
   },
   {
    "name": "dsh-peakrate",
@@ -510165,7 +510686,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-peakrate",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "log-li",
+   "_enriched": "|"
   },
   {
    "name": "dsh-longtext-input",
@@ -510192,7 +510718,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-longtext-input",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "levodoubt",
+   "_enriched": "|"
   },
   {
    "name": "dsh-token-live",
@@ -510217,7 +510748,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-token-live",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "woodfood111",
+   "_enriched": "|"
   },
   {
    "name": "dsh-thought-fold",
@@ -510240,7 +510776,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-thought-fold",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "new-beginner",
+   "_enriched": "|"
   },
   {
    "name": "dsh-composer-glass",
@@ -510265,7 +510806,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-composer-glass",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "lbunc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-go-sensei",
@@ -510288,7 +510834,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-go-sensei",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 1,
+   "repoOwner": "zhuang-a",
+   "_enriched": "|"
   },
   {
    "name": "dsh-background",
@@ -510317,7 +510868,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-background-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "liuliyisui",
+   "_enriched": "|"
   },
   {
    "name": "dsh-custom-css",
@@ -510344,7 +510900,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-custom-css-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "fox4096",
+   "_enriched": "|"
   },
   {
    "name": "pi-web-ui-plugins",
@@ -510369,7 +510930,12 @@
    ],
    "trust": "Silver",
    "slug": "pi-web-ui-plugins",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jensen95",
+   "_enriched": "|"
   },
   {
    "name": "dsh-locale-es",
@@ -510395,7 +510961,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-locale-es",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "guidomaxier",
+   "_enriched": "|"
   },
   {
    "name": "dsh-better-display",
@@ -510420,7 +510991,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-better-display-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 27,
+   "depsOfficial": 12,
+   "repoOwner": "daha1216",
+   "_enriched": "|"
   },
   {
    "name": "Arknights-flavor-theme",
@@ -510445,7 +511021,12 @@
    ],
    "trust": "Gold",
    "slug": "arknights-flavor-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lzhhhhc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-theme-newsprint",
@@ -510470,7 +511051,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-theme-newsprint",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "2754lm",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-fluffy-yard",
@@ -510496,7 +511082,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-fluffy-yard",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "daxyao",
+   "_enriched": "|"
   },
   {
    "name": "@HaydenSmith1121/dsh-wallhaven-wallpaper",
@@ -510521,7 +511112,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-wallhaven-wallpaper",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "haydensmith1121",
+   "_enriched": "|"
   },
   {
    "name": "@shkzhang/dsh-appearance",
@@ -510546,7 +511142,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-appearance-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "shkzhang",
+   "_enriched": "|"
   },
   {
    "name": "@Hwayn-pixel/dsh-image-skin",
@@ -510573,7 +511174,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-image-skin-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "hwayn-pixel",
+   "_enriched": "|"
   },
   {
    "name": "@karottc/dsh-plugin-workspace-sorted",
@@ -510599,7 +511205,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-workspace-sorted",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "karottc",
+   "_enriched": "|"
   },
   {
    "name": "@ireza7/dsh-persian-rtl",
@@ -510624,7 +511235,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-persian-rtl",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ireza7",
+   "_enriched": "|"
   },
   {
    "name": "@hawkongz/dsh-chat-locator",
@@ -510650,7 +511266,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-chat-locator",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "hawkongz",
+   "_enriched": "|"
   },
   {
    "name": "@kenz1117/dsh-ui-rainbowspeak",
@@ -510675,7 +511296,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-ui-rainbowspeak",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 12,
+   "depsOfficial": 11,
+   "repoOwner": "kenz1117",
+   "_enriched": "|"
   },
   {
    "name": "@qaz040619/dsh-bluefatfish",
@@ -510700,7 +511326,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-bluefatfish",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "qaz040619",
+   "_enriched": "|"
   },
   {
    "name": "@magian1127/GodotMCP",
@@ -510726,7 +511357,12 @@
    ],
    "trust": "Silver",
    "slug": "godotmcp",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "magian1127",
+   "_enriched": "|"
   },
   {
    "name": "@ThinkofRain1213/dsh-smooth-cursor-patched",
@@ -510752,7 +511388,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-smooth-cursor-patched",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 5,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "thinkofrain1213",
+   "_enriched": "|"
   },
   {
    "name": "@zanechen6/dsh-assistant-skin",
@@ -510777,7 +511418,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-assistant-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 0,
+   "repoOwner": "zanechen6",
+   "_enriched": "|"
   },
   {
    "name": "@banana770/dsh-model-select-collapse",
@@ -510803,7 +511449,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-model-select-collapse",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "banana770",
+   "_enriched": "|"
   },
   {
    "name": "@zdz6215591/dsh-theme-doubao",
@@ -510829,7 +511480,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-theme-doubao",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zdz6215591",
+   "_enriched": "|"
   },
   {
    "name": "@jackovibe/dsh-settings-order",
@@ -510855,7 +511511,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-settings-order",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 4,
+   "repoOwner": "jackovibe",
+   "_enriched": "|"
   },
   {
    "name": "@yvhcel888/dsh-slide-gauge",
@@ -510880,7 +511541,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-slide-gauge",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yvhcel888",
+   "_enriched": "|"
   },
   {
    "name": "@Eapp1e/dsh-poker",
@@ -510905,7 +511571,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-poker",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "eapp1e",
+   "_enriched": "|"
   },
   {
    "name": "@zhang-guo-wen/dsh-ui-beautify",
@@ -510931,7 +511602,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-ui-beautify-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zhang-guo-wen",
+   "_enriched": "|"
   },
   {
    "name": "@victorygod/dsh-tavern-fengyue",
@@ -510956,7 +511632,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-tavern-fengyue",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "victorygod",
+   "_enriched": "|"
   },
   {
    "name": "@CosmoSail/dsh-bloomglass",
@@ -510982,7 +511663,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-bloomglass",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "cosmosail",
+   "_enriched": "|"
   },
   {
    "name": "@huzhengbang2007/dsh-orca-glass",
@@ -511008,7 +511694,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-orca-glass",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "huzhengbang2007",
+   "_enriched": "|"
   },
   {
    "name": "@renjie2026/dsh-theme-gallery",
@@ -511033,7 +511724,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-theme-gallery-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 5,
+   "repoOwner": "renjie2026",
+   "_enriched": "|"
   },
   {
    "name": "@yuanzukun/dsh-plugin-cards",
@@ -511058,7 +511754,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-cards",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yuanzukun",
+   "_enriched": "|"
   },
   {
    "name": "@weibaohui/dsh-fireworks",
@@ -511083,7 +511784,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-fireworks",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "weibaohui",
+   "_enriched": "|"
   },
   {
    "name": "@ZhaoAndy821/dsh-motion-background",
@@ -511110,7 +511816,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-motion-background",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zhaoandy821",
+   "_enriched": "|"
   },
   {
    "name": "@Ln1m/dsh-vk-suite",
@@ -511136,7 +511847,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-vk-suite",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ln1m",
+   "_enriched": "|"
   },
   {
    "name": "@Daniel92Q/dsh-sidebar-footer-stack",
@@ -511161,7 +511877,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-sidebar-footer-stack",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "daniel92q",
+   "_enriched": "|"
   },
   {
    "name": "@DevTarlow/dsh-background-swapper",
@@ -511187,7 +511908,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-background-swapper",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "devtarlow",
+   "_enriched": "|"
   },
   {
    "name": "@Theflowyears/dsh-arknights-theme",
@@ -511213,7 +511939,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-arknights-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "theflowyears",
+   "_enriched": "|"
   },
   {
    "name": "@Sostay/dsh-wallpaper",
@@ -511239,7 +511970,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-wallpaper-13",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sostay",
+   "_enriched": "|"
   },
   {
    "name": "@lilcandi/dsh-any-background-plus",
@@ -511266,7 +512002,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-any-background-plus",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 11,
+   "depsOfficial": 9,
+   "repoOwner": "lilcandi",
+   "_enriched": "|"
   },
   {
    "name": "@meng-114/dsh-settings-nav-collapse",
@@ -511292,7 +512033,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-settings-nav-collapse",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "meng-114",
+   "_enriched": "|"
   },
   {
    "name": "@Ln1m/dsh-host-splash",
@@ -511317,7 +512063,12 @@
    ],
    "trust": "Bronze",
    "slug": "dsh-host-splash",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ln1m",
+   "_enriched": "|"
   },
   {
    "name": "@xieluyang912/dsh-live2d-widget",
@@ -511343,7 +512094,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-live2d-widget-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xieluyang912",
+   "_enriched": "|"
   },
   {
    "name": "@Sovero/dsh_plugins",
@@ -511368,7 +512124,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugins-127",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 5,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sovero",
+   "_enriched": "|"
   },
   {
    "name": "@AzusaKe/dsh-bafx",
@@ -511393,7 +512154,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-bafx",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "azusake",
+   "_enriched": "|"
   },
   {
    "name": "@sknagato/dsh-plugin-fc-emulator",
@@ -511419,7 +512185,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-fc-emulator",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sknagato",
+   "_enriched": "|"
   },
   {
    "name": "@Lmf-ynu/dsh-aurora-glass",
@@ -511444,7 +512215,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-aurora-glass",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "lmf-ynu",
+   "_enriched": "|"
   },
   {
    "name": "@Mgeeeeee/dsh-ui-personalization",
@@ -511469,7 +512245,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-ui-personalization",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mgeeeeee",
+   "_enriched": "|"
   },
   {
    "name": "@Erbsen16/dsh-client-ui-dracula",
@@ -511494,7 +512275,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-client-ui-dracula",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "erbsen16",
+   "_enriched": "|"
   },
   {
    "name": "@better-er/dsh-mobile-drawer",
@@ -511519,7 +512305,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-mobile-drawer",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 4,
+   "repoOwner": "better-er",
+   "_enriched": "|"
   },
   {
    "name": "@Longxiangjunlin/dsh-endfield-theme",
@@ -511545,7 +512336,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-endfield-theme-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "longxiangjunlin",
+   "_enriched": "|"
   },
   {
    "name": "@Richardwongyk/dsh-happy-reader",
@@ -511570,7 +512366,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-happy-reader",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "richardwongyk",
+   "_enriched": "|"
   },
   {
    "name": "@DC-507/dsh-zoom",
@@ -511596,7 +512397,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-zoom",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "dc-507",
+   "_enriched": "|"
   },
   {
    "name": "@Asheep233/dsh-tool-indent",
@@ -511622,7 +512428,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-tool-indent",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "asheep233",
+   "_enriched": "|"
   },
   {
    "name": "@qiweiii/dsh-brand-studio",
@@ -511648,7 +512459,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-brand-studio",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "qiweiii",
+   "_enriched": "|"
   },
   {
    "name": "@hiocobueno653-pixel/dsh-ui-polish",
@@ -511673,7 +512489,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-ui-polish",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "hiocobueno653-pixel",
+   "_enriched": "|"
   },
   {
    "name": "@laoye666-6/dsh-plugin-media-wallpaper",
@@ -511699,7 +512520,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-media-wallpaper",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "laoye666-6",
+   "_enriched": "|"
   },
   {
    "name": "@gollasmari87-commits/dsh-whale-voice",
@@ -511724,7 +512550,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-whale-voice",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "gollasmari87-commits",
+   "_enriched": "|"
   },
   {
    "name": "@LJY7812/dsh-winui-skin",
@@ -511750,7 +512581,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-winui-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ljy7812",
+   "_enriched": "|"
   },
   {
    "name": "@myYangyunfan/dsh-deepisland",
@@ -511776,7 +512612,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-deepisland",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 8,
+   "depsOfficial": 6,
+   "repoOwner": "myyangyunfan",
+   "_enriched": "|"
   },
   {
    "name": "@49zr664rb8-hue/dsh-codex-effort",
@@ -511801,7 +512642,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-codex-effort",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "49zr664rb8-hue",
+   "_enriched": "|"
   },
   {
    "name": "@gnk478/dsh-client-ui-wallpaper",
@@ -511827,7 +512673,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-wallpaper-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "gnk478",
+   "_enriched": "|"
   },
   {
    "name": "@juliankang4/dsh-locale-ko",
@@ -511853,7 +512704,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-locale-ko",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "juliankang4",
+   "_enriched": "|"
   },
   {
    "name": "@adesbusy/dsh-peak-indicator",
@@ -511878,7 +512734,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-peak-indicator-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "adesbusy",
+   "_enriched": "|"
   },
   {
    "name": "@kuixiu/dsh-pet",
@@ -511904,7 +512765,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-pet-14",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "kuixiu",
+   "_enriched": "|"
   },
   {
    "name": "@luoyuejun9/dsh-skin-rotation",
@@ -511929,7 +512795,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-skin-rotation",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "luoyuejun9",
+   "_enriched": "|"
   },
   {
    "name": "@2034126171/dsh-boot-animation-sound",
@@ -511954,7 +512825,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-boot-animation-sound",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "2034126171",
+   "_enriched": "|"
   },
   {
    "name": "@lpeixin/dsh-xiangqi-mate",
@@ -511977,7 +512853,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-xiangqi-mate",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lpeixin",
+   "_enriched": "|"
   },
   {
    "name": "@Ansellwan/DSH-Custom-Wallpaper",
@@ -512002,7 +512883,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-custom-wallpaper-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ansellwan",
+   "_enriched": "|"
   },
   {
    "name": "@hello-heyongping/dsh-helloai-theme",
@@ -512027,7 +512913,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-helloai-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "hello-heyongping",
+   "_enriched": "|"
   },
   {
    "name": "@zxyxxby/dsh-appearance-tuner",
@@ -512052,7 +512943,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-appearance-tuner",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zxyxxby",
+   "_enriched": "|"
   },
   {
    "name": "@oumaekumiko0821/dsh-splash-gojo",
@@ -512078,7 +512974,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-splash-gojo-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "oumaekumiko0821",
+   "_enriched": "|"
   },
   {
    "name": "@4444Hao/dsh-codefall",
@@ -512103,7 +513004,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-codefall",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "4444hao",
+   "_enriched": "|"
   },
   {
    "name": "@blueziii/dsh-mc-agent",
@@ -512126,7 +513032,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-mc-agent-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 5,
+   "depsOfficial": 3,
+   "repoOwner": "blueziii",
+   "_enriched": "|"
   },
   {
    "name": "@rifkyazizf/dsh-session-tabs",
@@ -512151,7 +513062,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-session-tabs-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "rifkyazizf",
+   "_enriched": "|"
   },
   {
    "name": "@CN-Mg/dsh_infj_pet",
@@ -512176,7 +513092,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-infj-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "cn-mg",
+   "_enriched": "|"
   },
   {
    "name": "@berhbro/dsh-cyrene-theme",
@@ -512201,7 +513122,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-cyrene-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 4,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "berhbro",
+   "_enriched": "|"
   },
   {
    "name": "@drscrewdriver/dsh-tidy-display",
@@ -512226,7 +513152,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-tidy-display",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 30,
+   "depsOfficial": 13,
+   "repoOwner": "drscrewdriver",
+   "_enriched": "|"
   },
   {
    "name": "@blackstar-baba/dsh-bird-bike",
@@ -512252,7 +513183,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-bird-bike",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "blackstar-baba",
+   "_enriched": "|"
   },
   {
    "name": "@whf-jx/dsh-wallpaper",
@@ -512281,7 +513217,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-wallpaper-14",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "whf-jx",
+   "_enriched": "|"
   },
   {
    "name": "@prgrmrwy/dsh-sidebar-session-provider-icon",
@@ -512306,7 +513247,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-sidebar-session-provider-icon",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "prgrmrwy",
+   "_enriched": "|"
   },
   {
    "name": "@EYEjunnnn/dsh-client-ui-solarized-grid",
@@ -512331,7 +513277,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-client-ui-solarized-grid",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "eyejunnnn",
+   "_enriched": "|"
   },
   {
    "name": "@Regex520/dsh-m3-monet",
@@ -512356,7 +513307,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-m3-monet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "regex520",
+   "_enriched": "|"
   },
   {
    "name": "@shunshoudesi/dsh-focus-brief",
@@ -512382,7 +513338,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-focus-brief",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "shunshoudesi",
+   "_enriched": "|"
   },
   {
    "name": "@zhanghzdev/dsh-theme-button",
@@ -512408,7 +513369,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-theme-button",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zhanghzdev",
+   "_enriched": "|"
   },
   {
    "name": "@deepseaandhighsky-arch/dsh-wallpaper",
@@ -512434,7 +513400,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-wallpaper-15",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "deepseaandhighsky-arch",
+   "_enriched": "|"
   },
   {
    "name": "@Fo-Rimuru/dsh-thinking-panel",
@@ -512459,7 +513430,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-thinking-panel",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 9,
+   "depsOfficial": 8,
+   "repoOwner": "fo-rimuru",
+   "_enriched": "|"
   },
   {
    "name": "@Hyfwdnmd666/dsh-ai-ball",
@@ -512484,7 +513460,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-ai-ball",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "hyfwdnmd666",
+   "_enriched": "|"
   },
   {
    "name": "@Heidashuai-X/dsh-recharge-animation",
@@ -512509,7 +513490,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-recharge-animation",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "heidashuai-x",
+   "_enriched": "|"
   },
   {
    "name": "@jungenius-stack/dsh-zcode-ui",
@@ -512536,7 +513522,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-zcode-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 15,
+   "depsOfficial": 12,
+   "repoOwner": "jungenius-stack",
+   "_enriched": "|"
   },
   {
    "name": "@neobones/dsh-locale-es-cl",
@@ -512562,7 +513553,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-locale-es-cl",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "neobones",
+   "_enriched": "|"
   },
   {
    "name": "@SpookyWaste/dsh-ohjingjing-team",
@@ -512587,7 +513583,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-ohjingjing-team",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "spookywaste",
+   "_enriched": "|"
   },
   {
    "name": "dsh-memory",
@@ -512613,7 +513614,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-memory",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 4,
+   "repoOwner": "ben7am1n",
+   "_enriched": "|"
   },
   {
    "name": "dsh-memory",
@@ -512640,7 +513646,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-memory-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "amengclass",
+   "_enriched": "|"
   },
   {
    "name": "workled",
@@ -512665,7 +513676,12 @@
    ],
    "trust": "Silver",
    "slug": "workled",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "git-hub-cloud",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugins",
@@ -512688,7 +513704,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-plugins-14",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ztutz",
+   "_enriched": "|"
   },
   {
    "name": "dsh-report-card",
@@ -512711,7 +513732,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-report-card",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 32,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "hccccc01333",
+   "_enriched": "|"
   },
   {
    "name": "DeepSeek-Harness-Breathing-BG",
@@ -512734,7 +513760,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "deepseek-harness-breathing-bg",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "charserhh",
+   "_enriched": "|"
   },
   {
    "name": "dsh-progress-viz",
@@ -512757,7 +513788,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-progress-viz",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "2008924",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-slingshot",
@@ -512783,7 +513819,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-slingshot",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jingkaitang",
+   "_enriched": "|"
   },
   {
    "name": "dsh-esc-stop",
@@ -512808,7 +513849,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-esc-stop",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "clausyang",
+   "_enriched": "|"
   },
   {
    "name": "dsh-chat-flow-re-layout",
@@ -512835,7 +513881,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-chat-flow-re-layout",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "jkcltc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-phone-ui",
@@ -512858,7 +513909,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-phone-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "c04817958-hub",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-control",
@@ -512883,7 +513939,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-control",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 8,
+   "depsOfficial": 6,
+   "repoOwner": "chenluyao680",
+   "_enriched": "|"
   },
   {
    "name": "dsh-archives",
@@ -512910,7 +513971,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-archives",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chou109",
+   "_enriched": "|"
   },
   {
    "name": "dsh-show-image",
@@ -512936,7 +514002,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-show-image",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "mkibera",
+   "_enriched": "|"
   },
   {
    "name": "dsh-sidechat",
@@ -512962,7 +514033,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-sidechat",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 25,
+   "depsOfficial": 24,
+   "repoOwner": "mintcolour",
+   "_enriched": "|"
   },
   {
    "name": "dsh-details-panel",
@@ -512989,7 +514065,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-details-panel",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "gancaozi",
+   "_enriched": "|"
   },
   {
    "name": "dsh-island",
@@ -513014,7 +514095,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-island-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chuantianml",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skill-viewer",
@@ -513040,7 +514126,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-skill-viewer-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "failing-coachman563",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugins",
@@ -513063,7 +514154,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-plugins-19",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "neoeto",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skill-fuzzy",
@@ -513089,7 +514185,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-skill-fuzzy",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ch1bug",
+   "_enriched": "|"
   },
   {
    "name": "dsh-archived-conversations",
@@ -513116,7 +514217,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-archived-conversations-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "aks1st",
+   "_enriched": "|"
   },
   {
    "name": "dsh-msg-tools",
@@ -513141,7 +514247,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-msg-tools",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yaya716",
+   "_enriched": "|"
   },
   {
    "name": "lingmu-dsh-plugin",
@@ -513164,7 +514275,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "lingmu-dsh-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "biggayjiumo",
+   "_enriched": "|"
   },
   {
    "name": "dsh-hud",
@@ -513187,7 +514303,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-hud-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 16,
+   "depsOfficial": 16,
+   "repoOwner": "yuanliangxiannan",
+   "_enriched": "|"
   },
   {
    "name": "dsh-conversation-nav",
@@ -513212,7 +514333,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-conversation-nav",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ulabe",
+   "_enriched": "|"
   },
   {
    "name": "dsh-voice-input-plugin",
@@ -513237,7 +514363,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-voice-input-plugin-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "dddzzz123-dz",
+   "_enriched": "|"
   },
   {
    "name": "dsh-usage-dashboard",
@@ -513263,7 +514394,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-usage-dashboard-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "xinmo114514",
+   "_enriched": "|"
   },
   {
    "name": "dsh-deepseek-balance",
@@ -513286,7 +514422,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-deepseek-balance-6",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "btbxbob",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-sound",
@@ -513312,7 +514453,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-session-sound",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mst19711",
+   "_enriched": "|"
   },
   {
    "name": "dsh-auto-memory",
@@ -513339,7 +514485,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-auto-memory-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "1304836815",
+   "_enriched": "|"
   },
   {
    "name": "my-dsh-plugins",
@@ -513365,7 +514516,12 @@
    ],
    "trust": "Silver",
    "slug": "my-dsh-plugins",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jhonden",
+   "_enriched": "|"
   },
   {
    "name": "whale-desktop-pet-v2",
@@ -513390,7 +514546,12 @@
    ],
    "trust": "Silver",
    "slug": "whale-desktop-pet-v2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "htup1",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-toggle",
@@ -513415,7 +514576,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-toggle-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "huntersxy",
+   "_enriched": "|"
   },
   {
    "name": "dsh-opencode-go-quota-card",
@@ -513440,7 +514606,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-opencode-go-quota-card",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "swordsifu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skill-manager",
@@ -513467,7 +514638,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-skill-manager-8",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "jackmis0724",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobile-ui",
@@ -513492,7 +514668,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-mobile-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "jackuh105",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-cost",
@@ -513517,7 +514698,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-cost-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "dog-lin",
+   "_enriched": "|"
   },
   {
    "name": "dsh-xiaoyao-skins",
@@ -513544,7 +514730,12 @@
    ],
    "trust": "Unrated",
    "slug": "dsh-xiaoyao-skins-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "hardcandydemoralisation573",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobUI",
@@ -513569,7 +514760,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-mobui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "richards878",
+   "_enriched": "|"
   },
   {
    "name": "jayhe-mdviewer",
@@ -513594,7 +514790,12 @@
    ],
    "trust": "Silver",
    "slug": "jayhe-mdviewer",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "1149784810",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-manager",
@@ -513619,7 +514820,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-manager-7",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "wsgsety",
+   "_enriched": "|"
   },
   {
    "name": "dsh-aurora-theme",
@@ -513644,7 +514850,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-aurora-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "seekerwxy",
+   "_enriched": "|"
   },
   {
    "name": "dsh-custom-wallpaper",
@@ -513671,7 +514882,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-custom-wallpaper",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "functionhooktju",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-whalefeed",
@@ -513697,7 +514913,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-whalefeed",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "pythonshiyi",
+   "_enriched": "|"
   },
   {
    "name": "dsh-pixel-skin",
@@ -513723,7 +514944,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-pixel-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "adaning",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-folder-tidy",
@@ -513749,7 +514975,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-folder-tidy",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "9epuuuu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ux-plugins",
@@ -513772,7 +515003,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-ux-plugins",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "kutlukgit",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-nav",
@@ -513798,7 +515034,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-nav",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "tuogusa",
+   "_enriched": "|"
   },
   {
    "name": "dsh-msgrail",
@@ -513823,7 +515064,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-msgrail-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chou109",
+   "_enriched": "|"
   },
   {
    "name": "dshdesktop-client",
@@ -513848,7 +515094,12 @@
    ],
    "trust": "Silver",
    "slug": "dshdesktop-client",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "ackow",
+   "_enriched": "|"
   },
   {
    "name": "dsh-balance-plugin",
@@ -513871,7 +515122,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-balance-plugin-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "r0bert001",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mindforge",
@@ -513896,7 +515152,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-mindforge",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "opok-ops",
+   "_enriched": "|"
   },
   {
    "name": "dsh-essentials-pack",
@@ -513919,7 +515180,12 @@
    "ucs": [],
    "trust": "Unrated",
    "slug": "dsh-essentials-pack",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "w2112515",
+   "_enriched": "|"
   },
   {
    "name": "dsh-wexin",
@@ -513944,7 +515210,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-wexin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "laplaceyoung",
+   "_enriched": "|"
   },
   {
    "name": "DSH-BalanceHUD",
@@ -513969,7 +515240,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-balancehud",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "inlispwrad",
+   "_enriched": "|"
   },
   {
    "name": "dsh-voice-input",
@@ -513994,7 +515270,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-voice-input-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "newdanew",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobile",
@@ -514019,7 +515300,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-mobile-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "ericleoo",
+   "_enriched": "|"
   },
   {
    "name": "dsh-chime",
@@ -514045,7 +515331,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-chime",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "hto404",
+   "_enriched": "|"
   },
   {
    "name": "dsh-pets",
@@ -514072,7 +515363,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-pets",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 10,
+   "depsOfficial": 9,
+   "repoOwner": "eivmosn",
+   "_enriched": "|"
   },
   {
    "name": "dsh-passive-memory",
@@ -514098,7 +515394,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-passive-memory",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 6,
+   "repoOwner": "metheusnull",
+   "_enriched": "|"
   },
   {
    "name": "dsh-wallpaper",
@@ -514125,7 +515426,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-wallpaper-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "scigeolight",
+   "_enriched": "|"
   },
   {
    "name": "dsh-whale-picks",
@@ -514148,7 +515454,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-whale-picks",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "leekai233",
+   "_enriched": "|"
   },
   {
    "name": "dsh-pixel-pet",
@@ -514173,7 +515484,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-pixel-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "henn4617",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-tabs",
@@ -514198,7 +515514,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-session-tabs",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "seekerwxy",
+   "_enriched": "|"
   },
   {
    "name": "dsh-web-plugins",
@@ -514223,7 +515544,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-web-plugins",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "fan969690",
+   "_enriched": "|"
   },
   {
    "name": "dsh-delete-session-plugin",
@@ -514246,7 +515572,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-delete-session-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wujiahaocoder",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-prompt-guard",
@@ -514271,7 +515602,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-prompt-guard",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "davidgereb",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-gallery",
@@ -514294,7 +515630,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-plugin-gallery",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yfzhou0904",
+   "_enriched": "|"
   },
   {
    "name": "dsh-conversation-minimap",
@@ -514317,7 +515658,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-conversation-minimap",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 7,
+   "depsOfficial": 5,
+   "repoOwner": "bilbillm",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skill-manager",
@@ -514344,7 +515690,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-skill-manager-10",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yaya716",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugins",
@@ -514370,7 +515721,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugins-31",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "onchainyaotoshi",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-better-mobile-ui",
@@ -514395,7 +515751,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-better-mobile-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "davidgereb",
+   "_enriched": "|"
   },
   {
    "name": "dsh-workspace-pin",
@@ -514420,7 +515781,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-workspace-pin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "seekerwxy",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugins",
@@ -514446,7 +515812,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugins-34",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "amazing-fish",
+   "_enriched": "|"
   },
   {
    "name": "dsh-blackhole",
@@ -514469,7 +515840,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-blackhole",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "makkishizu",
+   "_enriched": "|"
   },
   {
    "name": "pview-panel",
@@ -514498,7 +515874,12 @@
    ],
    "trust": "Silver",
    "slug": "pview-panel",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "cnskycn",
+   "_enriched": "|"
   },
   {
    "name": "dsh-voice-input",
@@ -514521,7 +515902,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-voice-input-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "juexiongchen-boop",
+   "_enriched": "|"
   },
   {
    "name": "dsh-lol-client",
@@ -514544,7 +515930,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-lol-client",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "pixelieee",
+   "_enriched": "|"
   },
   {
    "name": "model-balance-flyout",
@@ -514569,7 +515960,12 @@
    ],
    "trust": "Silver",
    "slug": "model-balance-flyout",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "julygotostudy",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mcp-panel",
@@ -514592,7 +515988,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-mcp-panel-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "superpaigu",
+   "_enriched": "|"
   },
   {
    "name": "deepseek-harness-zh-tw",
@@ -514615,7 +516016,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "deepseek-harness-zh-tw",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chiyulogg-commits",
+   "_enriched": "|"
   },
   {
    "name": "dsh-enter",
@@ -514640,7 +516046,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-enter",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "ch3sh-lc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-jarvis-pet",
@@ -514665,7 +516076,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-jarvis-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "dwefwevfe",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-message-nav",
@@ -514690,7 +516106,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-message-nav",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wuzehao888",
+   "_enriched": "|"
   },
   {
    "name": "deepseek-harness-sentence-reasoning",
@@ -514713,7 +516134,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "deepseek-harness-sentence-reasoning",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chiyulogg-commits",
+   "_enriched": "|"
   },
   {
    "name": "dsh-input-history",
@@ -514739,7 +516165,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-input-history-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sunshaobei",
+   "_enriched": "|"
   },
   {
    "name": "dsh-opencode-go-usage",
@@ -514764,7 +516195,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-opencode-go-usage-7",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "qknc-bot",
+   "_enriched": "|"
   },
   {
    "name": "dsh-nyan-context-progress",
@@ -514790,7 +516226,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-nyan-context-progress",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "fengling375",
+   "_enriched": "|"
   },
   {
    "name": "deepseek-harness-gamepad-cursor",
@@ -514813,7 +516254,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "deepseek-harness-gamepad-cursor",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chuyue-1",
+   "_enriched": "|"
   },
   {
    "name": "dsh-bubble-nav",
@@ -514838,7 +516284,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-bubble-nav",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "xccpddym",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-cache-hit",
@@ -514863,7 +516314,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-cache-hit",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sqs404",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-daily-summary",
@@ -514886,7 +516342,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-client-ui-daily-summary",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sqs404",
+   "_enriched": "|"
   },
   {
    "name": "dsh-companion",
@@ -514913,7 +516374,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-companion-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "gjnzsu",
+   "_enriched": "|"
   },
   {
    "name": "DeepSeek-Harness-Bocchi-UI",
@@ -514938,7 +516404,12 @@
    ],
    "trust": "Silver",
    "slug": "deepseek-harness-bocchi-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xjg12345",
+   "_enriched": "|"
   },
   {
    "name": "dsh-anime-skins",
@@ -514963,7 +516434,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-anime-skins",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "zrtbdss",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-overview",
@@ -514990,7 +516466,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-overview",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xianyu-ya",
+   "_enriched": "|"
   },
   {
    "name": "dsh-theme-huluwa",
@@ -515016,7 +516497,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-theme-huluwa",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jayliu2025-vip",
+   "_enriched": "|"
   },
   {
    "name": "dsh-widgets-plugin",
@@ -515041,7 +516527,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-widgets-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zhangsaizz",
+   "_enriched": "|"
   },
   {
    "name": "timeweave-harness-plugin",
@@ -515068,7 +516559,12 @@
    ],
    "trust": "Unrated",
    "slug": "timeweave-harness-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lesleyshi1015",
+   "_enriched": "|"
   },
   {
    "name": "dsh-cost-tracker",
@@ -515091,7 +516587,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-cost-tracker-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ruozhi5067",
+   "_enriched": "|"
   },
   {
    "name": "dsh-header-controls",
@@ -515114,7 +516615,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-header-controls",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "kgwdonkey",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skills-manager",
@@ -515140,7 +516646,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-skills-manager-3-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zhangzheng25",
+   "_enriched": "|"
   },
   {
    "name": "dsh-dlc",
@@ -515167,7 +516678,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-dlc",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "soli0x4ea",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-canvas",
@@ -515194,7 +516710,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-canvas-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "tabbyaccessorial446",
+   "_enriched": "|"
   },
   {
    "name": "furina-dsh-pet",
@@ -515220,7 +516741,12 @@
    ],
    "trust": "Silver",
    "slug": "furina-dsh-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "kline-dev",
+   "_enriched": "|"
   },
   {
    "name": "dsh-harness-memory",
@@ -515245,7 +516771,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-harness-memory",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "peclound",
+   "_enriched": "|"
   },
   {
    "name": "dsh-custom-ui",
@@ -515271,7 +516802,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-custom-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "nailing10086-zx",
+   "_enriched": "|"
   },
   {
    "name": "dsh-deepseek-quota",
@@ -515296,7 +516832,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-deepseek-quota-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ricardolicong",
+   "_enriched": "|"
   },
   {
    "name": "dsh-godot",
@@ -515322,7 +516863,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-godot",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "slaltum",
+   "_enriched": "|"
   },
   {
    "name": "dsh-user-prompt",
@@ -515347,7 +516893,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-user-prompt",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "mdawmg",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-mobile-mono",
@@ -515373,7 +516924,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-mobile-mono",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mioyulin",
+   "_enriched": "|"
   },
   {
    "name": "dsh-chat-width",
@@ -515399,7 +516955,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-chat-width-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "anakincao",
+   "_enriched": "|"
   },
   {
    "name": "DSH-deleted-and-history-button",
@@ -515426,7 +516987,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-deleted-and-history-button",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "qwased",
+   "_enriched": "|"
   },
   {
    "name": "dsh-header-clock",
@@ -515449,7 +517015,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-header-clock",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yangweigao",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-manager",
@@ -515472,7 +517043,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-plugin-manager-14",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "ftima-w",
+   "_enriched": "|"
   },
   {
    "name": "dsh-quota-dashboard",
@@ -515498,7 +517074,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-quota-dashboard",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "wangyong1972",
+   "_enriched": "|"
   },
   {
    "name": "dsh-usage-dashboard",
@@ -515523,7 +517104,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-usage-dashboard-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "alphazer01214",
+   "_enriched": "|"
   },
   {
    "name": "deepseek-harness-skin",
@@ -515548,7 +517134,12 @@
    ],
    "trust": "Gold",
    "slug": "deepseek-harness-skin-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zdram",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-task-panel",
@@ -515574,7 +517165,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-task-panel",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xiaogu619520",
+   "_enriched": "|"
   },
   {
    "name": "dsh-side-notify",
@@ -515600,7 +517196,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-side-notify",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 3,
+   "repoOwner": "realpkuasule",
+   "_enriched": "|"
   },
   {
    "name": "dsh-workshop",
@@ -515623,7 +517224,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-workshop-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zlyraz",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-manager",
@@ -515649,7 +517255,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-manager-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "superpaigu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-marmot-pet",
@@ -515674,7 +517285,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-marmot-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "theisadmin",
+   "_enriched": "|"
   },
   {
    "name": "dsh-herobar-idle",
@@ -515699,7 +517315,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-herobar-idle",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ewanice",
+   "_enriched": "|"
   },
   {
    "name": "dsh-theme",
@@ -515726,7 +517347,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yangatc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-archive-panel",
@@ -515751,7 +517377,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-archive-panel",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "realpkuasule",
+   "_enriched": "|"
   },
   {
    "name": "dsh-conversation-outline",
@@ -515774,7 +517405,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-conversation-outline-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "superpaigu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-sidechat",
@@ -515799,7 +517435,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-sidechat-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 24,
+   "depsOfficial": 20,
+   "repoOwner": "xiaozhiaixue",
+   "_enriched": "|"
   },
   {
    "name": "suanlayu-dsh-plugins",
@@ -515825,7 +517466,12 @@
    ],
    "trust": "Silver",
    "slug": "suanlayu-dsh-plugins",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "suanlayu666",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mcp-manager",
@@ -515848,7 +517494,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-mcp-manager-7",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zsvd",
+   "_enriched": "|"
   },
   {
    "name": "dsh-archive-manager",
@@ -515874,7 +517525,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-archive-manager-8",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 0,
+   "repoOwner": "lianbinzhou",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-turn-chime",
@@ -515899,7 +517555,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-client-ui-turn-chime",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "liuyun847",
+   "_enriched": "|"
   },
   {
    "name": "dsh-wallpaper-engine",
@@ -515925,7 +517586,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-wallpaper-engine-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 4,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "drmi5446",
+   "_enriched": "|"
   },
   {
    "name": "dsh-collection",
@@ -515952,7 +517618,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-collection",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sweatybear12138",
+   "_enriched": "|"
   },
   {
    "name": "deepseek-haeness-pet",
@@ -515977,7 +517648,12 @@
    ],
    "trust": "Silver",
    "slug": "deepseek-haeness-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "z15692312501",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-delete",
@@ -516003,7 +517679,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-delete-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yhprime",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-manager",
@@ -516028,7 +517709,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-manager-16",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 5,
+   "repoOwner": "penglai-doll",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skin-pack",
@@ -516055,7 +517741,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-skin-pack",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "uckkk",
+   "_enriched": "|"
   },
   {
    "name": "dsh-turn-nav",
@@ -516081,7 +517772,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-turn-nav",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "xiaheng1",
+   "_enriched": "|"
   },
   {
    "name": "dsh-sidechat",
@@ -516106,7 +517802,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-sidechat-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 24,
+   "depsOfficial": 20,
+   "repoOwner": "realpkuasule",
+   "_enriched": "|"
   },
   {
    "name": "star-harness",
@@ -516131,7 +517832,12 @@
    ],
    "trust": "Silver",
    "slug": "star-harness",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 19,
+   "depsOfficial": 18,
+   "repoOwner": "dmsobtl",
+   "_enriched": "|"
   },
   {
    "name": "dsh-archive-panel",
@@ -516157,7 +517863,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-archive-panel-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xiaozhiaixue",
+   "_enriched": "|"
   },
   {
    "name": "Whale-QwQ",
@@ -516182,7 +517893,12 @@
    ],
    "trust": "Silver",
    "slug": "whale-qwq",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jisakuna",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skill-manager",
@@ -516205,7 +517921,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-skill-manager-16",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "welsione",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-plugin-manager",
@@ -516228,7 +517949,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-ui-plugin-manager",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 3,
+   "repoOwner": "xiyue718",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-models-reasoning",
@@ -516251,7 +517977,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-ui-models-reasoning",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "qmy777",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-message-nav",
@@ -516274,7 +518005,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-ui-message-nav",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 3,
+   "repoOwner": "xiyue718",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-file-browser",
@@ -516300,7 +518036,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-ui-file-browser",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 8,
+   "depsOfficial": 5,
+   "repoOwner": "xiyue718",
+   "_enriched": "|"
   },
   {
    "name": "dsh-files-tab",
@@ -516325,7 +518066,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-files-tab",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "dzwalker",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-archive-manager",
@@ -516351,7 +518097,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-ui-archive-manager",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 4,
+   "repoOwner": "xiyue718",
+   "_enriched": "|"
   },
   {
    "name": "dsh-pet",
@@ -516376,7 +518127,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-pet-7",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "ldystudy0913-jpg",
+   "_enriched": "|"
   },
   {
    "name": "dsh-whale-pet",
@@ -516402,7 +518158,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-whale-pet-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zuishi2006-pixel",
+   "_enriched": "|"
   },
   {
    "name": "dsh-float-window",
@@ -516428,7 +518189,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-float-window",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "imkingjh999",
+   "_enriched": "|"
   },
   {
    "name": "dsh-file-explorer",
@@ -516454,7 +518220,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-file-explorer-6",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "zurrll",
+   "_enriched": "|"
   },
   {
    "name": "dsh-experts",
@@ -516479,7 +518250,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-experts-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 11,
+   "depsOfficial": 10,
+   "repoOwner": "fuchao2pku",
+   "_enriched": "|"
   },
   {
    "name": "dsh-voice",
@@ -516502,7 +518278,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-voice-8",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "kotdath",
+   "_enriched": "|"
   },
   {
    "name": "dsh_plugins",
@@ -516527,7 +518308,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugins-48",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "moveharder",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-store",
@@ -516553,7 +518339,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-store-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 4,
+   "repoOwner": "maoruoyu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-conversation-nav",
@@ -516579,7 +518370,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-conversation-nav-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "fiker1203",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugins",
@@ -516602,7 +518398,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-plugins-49",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mingbing-get",
+   "_enriched": "|"
   },
   {
    "name": "dsh-wallpaper",
@@ -516629,7 +518430,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-wallpaper-7",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "lueb386-lgtm",
+   "_enriched": "|"
   },
   {
    "name": "dsh-model-switcher",
@@ -516654,7 +518460,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-model-switcher",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "2275803244-cpu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-memory",
@@ -516679,7 +518490,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-memory-17",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "boomzikazita",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-delete",
@@ -516704,7 +518520,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-delete-6",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "txlznbzsdj-collab",
+   "_enriched": "|"
   },
   {
    "name": "dsh-translator",
@@ -516727,7 +518548,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-translator-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 14,
+   "depsOfficial": 11,
+   "repoOwner": "zhinian558",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobile-ui",
@@ -516752,7 +518578,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-mobile-ui-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 10,
+   "depsOfficial": 9,
+   "repoOwner": "perederey",
+   "_enriched": "|"
   },
   {
    "name": "dsh-valley-pixel-skin",
@@ -516778,7 +518609,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-valley-pixel-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "eachsheep",
+   "_enriched": "|"
   },
   {
    "name": "dsh-file-mention",
@@ -516803,7 +518639,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-file-mention-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "picno",
+   "_enriched": "|"
   },
   {
    "name": "roleplay-plugin",
@@ -516826,7 +518667,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "roleplay-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "longlongdragons",
+   "_enriched": "|"
   },
   {
    "name": "dsh-chat-history-locator",
@@ -516851,7 +518697,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-chat-history-locator",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "linanatoly",
+   "_enriched": "|"
   },
   {
    "name": "dsh-better-model-picker",
@@ -516877,7 +518728,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-better-model-picker",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "nannannan233",
+   "_enriched": "|"
   },
   {
    "name": "dsh-conversation-navigator",
@@ -516902,7 +518758,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-conversation-navigator",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wang122818",
+   "_enriched": "|"
   },
   {
    "name": "dsh-motion-plugin",
@@ -516927,7 +518788,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-motion-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yuxi-dev",
+   "_enriched": "|"
   },
   {
    "name": "dsh-workspace-pin",
@@ -516952,7 +518818,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-workspace-pin-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 7,
+   "depsOfficial": 6,
+   "repoOwner": "potterlee369-prog",
+   "_enriched": "|"
   },
   {
    "name": "dsh-balance",
@@ -516977,7 +518848,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-balance-13",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ywleeo",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-context-menu",
@@ -517003,7 +518879,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-context-menu-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "harzva",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-archive",
@@ -517028,7 +518909,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-session-archive-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 11,
+   "depsOfficial": 9,
+   "repoOwner": "opensaozi",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-pin",
@@ -517051,7 +518937,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-session-pin-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 7,
+   "depsOfficial": 7,
+   "repoOwner": "opensaozi",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobile-ui",
@@ -517077,7 +518968,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-mobile-ui-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lan450",
+   "_enriched": "|"
   },
   {
    "name": "dsh-desktop-pet",
@@ -517102,7 +518998,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-desktop-pet-6",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "galaxyccx",
+   "_enriched": "|"
   },
   {
    "name": "dsh-input-history",
@@ -517128,7 +519029,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-input-history-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "nightsvesa",
+   "_enriched": "|"
   },
   {
    "name": "dsh-conversation-tracker",
@@ -517154,7 +519060,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-conversation-tracker",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "timsok-shit",
+   "_enriched": "|"
   },
   {
    "name": "gamify-edu",
@@ -517179,7 +519090,12 @@
    ],
    "trust": "Silver",
    "slug": "gamify-edu",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 46,
+   "depsOfficial": 4,
+   "repoOwner": "binle1988",
+   "_enriched": "|"
   },
   {
    "name": "dsh-spotify-theme",
@@ -517204,7 +519120,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-spotify-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "msnlyy-rgb",
+   "_enriched": "|"
   },
   {
    "name": "dsh-pet-in-frame",
@@ -517229,7 +519150,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-pet-in-frame",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "harmlessfunny",
+   "_enriched": "|"
   },
   {
    "name": "dsh-sidebar-tools",
@@ -517256,7 +519182,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-sidebar-tools",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ffsszzll",
+   "_enriched": "|"
   },
   {
    "name": "dsh-native-session-split",
@@ -517279,7 +519210,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-native-session-split",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "neumannzc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-model-search",
@@ -517304,7 +519240,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-model-search",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 13,
+   "depsOfficial": 11,
+   "repoOwner": "heathhe",
+   "_enriched": "|"
   },
   {
    "name": "dsh-uispec",
@@ -517329,7 +519270,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-uispec",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "esperi",
+   "_enriched": "|"
   },
   {
    "name": "deepseek-harness-liverpool-theme",
@@ -517354,7 +519300,12 @@
    ],
    "trust": "Silver",
    "slug": "deepseek-harness-liverpool-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 8,
+   "depsOfficial": 7,
+   "repoOwner": "pinkear",
+   "_enriched": "|"
   },
   {
    "name": "dsh-agent-teams",
@@ -517377,7 +519328,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-agent-teams-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "misrightw",
+   "_enriched": "|"
   },
   {
    "name": "dsh-opencode-go-usage",
@@ -517403,7 +519359,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-opencode-go-usage-9",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "tsunamistr",
+   "_enriched": "|"
   },
   {
    "name": "dsh-setting-layout",
@@ -517426,7 +519387,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-setting-layout",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "walucktechniquean",
+   "_enriched": "|"
   },
   {
    "name": "DSH",
@@ -517449,7 +519415,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sean-gao",
+   "_enriched": "|"
   },
   {
    "name": "dsh-web-mermaid",
@@ -517474,7 +519445,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-web-mermaid",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "vtxf",
+   "_enriched": "|"
   },
   {
    "name": "dsh-hanami-theme",
@@ -517499,7 +519475,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-hanami-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wangjacks",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-hello",
@@ -517522,7 +519503,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-plugin-hello-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "v-dev-388",
+   "_enriched": "|"
   },
   {
    "name": "dsh-font-settings",
@@ -517545,7 +519531,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-font-settings",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "fuzz1og",
+   "_enriched": "|"
   },
   {
    "name": "dsh-FreeBackground",
@@ -517570,7 +519561,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-freebackground",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "skym31",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-pet",
@@ -517593,7 +519589,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-ui-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "hanyudong1994",
+   "_enriched": "|"
   },
   {
    "name": "dsh-status-balance",
@@ -517618,7 +519619,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-status-balance",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "turbo-harry",
+   "_enriched": "|"
   },
   {
    "name": "voice-input-plugin",
@@ -517641,7 +519647,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "voice-input-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lindong-k",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-wallpaper",
@@ -517668,7 +519679,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-wallpaper",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 13,
+   "depsOfficial": 11,
+   "repoOwner": "joeytisaly",
+   "_enriched": "|"
   },
   {
    "name": "dsh-archived-sessions",
@@ -517693,7 +519709,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-archived-sessions-8",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "kinomoto-hakage",
+   "_enriched": "|"
   },
   {
    "name": "dsh-usage-stats-dashboard",
@@ -517716,7 +519737,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-usage-stats-dashboard",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xinkezhou-byte",
+   "_enriched": "|"
   },
   {
    "name": "DSH-Aqua-Theme",
@@ -517741,7 +519767,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-aqua-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 10,
+   "depsOfficial": 9,
+   "repoOwner": "lcb522",
+   "_enriched": "|"
   },
   {
    "name": "dsh-quote",
@@ -517764,7 +519795,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-quote-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "edwardostarks",
+   "_enriched": "|"
   },
   {
    "name": "DSH-end-notify",
@@ -517789,7 +519825,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-end-notify",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "pulushen",
+   "_enriched": "|"
   },
   {
    "name": "dsh-gamemode",
@@ -517814,7 +519855,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-gamemode-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "fafaisa6305",
+   "_enriched": "|"
   },
   {
    "name": "DeepSeek-harness-Extension",
@@ -517837,7 +519883,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "deepseek-harness-extension-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 7,
+   "depsOfficial": 5,
+   "repoOwner": "crayonnan",
+   "_enriched": "|"
   },
   {
    "name": "dsh-emoji",
@@ -517860,7 +519911,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-emoji-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "uckkk",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugins",
@@ -517885,7 +519941,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugins-60",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "clancyliao",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobile-ui",
@@ -517908,7 +519969,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-mobile-ui-7",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "solarcrown57",
+   "_enriched": "|"
   },
   {
    "name": "dsh-balance-widget",
@@ -517931,7 +519997,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-balance-widget",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "kamiya7",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-pet",
@@ -517956,7 +520027,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-client-ui-pet-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lucasleecn",
+   "_enriched": "|"
   },
   {
    "name": "dsh-file-links",
@@ -517981,7 +520057,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-file-links",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "wmglimpser-hash",
+   "_enriched": "|"
   },
   {
    "name": "simple-dock",
@@ -518004,7 +520085,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "simple-dock",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "starsharryzhu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-id",
@@ -518030,7 +520116,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-id",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "realpkuasule",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ide-ui",
@@ -518055,7 +520146,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-ide-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "baikangwang",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-deepseek-balance",
@@ -518078,7 +520174,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-ui-deepseek-balance",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "seekercodes",
+   "_enriched": "|"
   },
   {
    "name": "dsh-prompt-history",
@@ -518103,7 +520204,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-prompt-history-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "cw1999mm",
+   "_enriched": "|"
   },
   {
    "name": "dsh-claude-theme",
@@ -518128,7 +520234,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-claude-theme-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "kc0ed",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-polish",
@@ -518153,7 +520264,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-polish",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "reachforstar",
+   "_enriched": "|"
   },
   {
    "name": "whale-pet",
@@ -518176,7 +520292,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "whale-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "19217057226",
+   "_enriched": "|"
   },
   {
    "name": "dsh-voice-gate",
@@ -518199,7 +520320,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-voice-gate",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yangfei222666-9",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-tabs",
@@ -518224,7 +520350,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-session-tabs-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "licat2023",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-notify",
@@ -518249,7 +520380,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-notify-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 9,
+   "depsOfficial": 8,
+   "repoOwner": "joeytisaly",
+   "_enriched": "|"
   },
   {
    "name": "dsh-reasoning",
@@ -518272,7 +520408,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-reasoning-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lanqin996",
+   "_enriched": "|"
   },
   {
    "name": "dsh-UI-web",
@@ -518297,7 +520438,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-ui-web",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mfwtw",
+   "_enriched": "|"
   },
   {
    "name": "dsh-monaco",
@@ -518320,7 +520466,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-monaco",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "uckkk",
+   "_enriched": "|"
   },
   {
    "name": "dsh-everyday-plugins",
@@ -518345,7 +520496,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-everyday-plugins",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "stellersurgecode",
+   "_enriched": "|"
   },
   {
    "name": "hundun-dsh",
@@ -518368,7 +520524,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "hundun-dsh",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "myflx",
+   "_enriched": "|"
   },
   {
    "name": "dsh-context-ring",
@@ -518393,7 +520554,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-context-ring",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xinkezhou-byte",
+   "_enriched": "|"
   },
   {
    "name": "dsh-opencode-go-quota",
@@ -518416,7 +520582,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-opencode-go-quota-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "weijianguizhou",
+   "_enriched": "|"
   },
   {
    "name": "dsh-openviking-client",
@@ -518442,7 +520613,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-openviking-client",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "ykfs",
+   "_enriched": "|"
   },
   {
    "name": "dsh-opencode-go-usage",
@@ -518465,7 +520641,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-opencode-go-usage-11",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yk1288",
+   "_enriched": "|"
   },
   {
    "name": "dsh-balance-panel",
@@ -518488,7 +520669,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-balance-panel-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "singlemelon",
+   "_enriched": "|"
   },
   {
    "name": "theme-coach-dsh",
@@ -518513,7 +520699,12 @@
    ],
    "trust": "Silver",
    "slug": "theme-coach-dsh",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "hanhan1137",
+   "_enriched": "|"
   },
   {
    "name": "LocalWhale-macOS",
@@ -518538,7 +520729,12 @@
    ],
    "trust": "Silver",
    "slug": "localwhale-macos",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "penglai-doll",
+   "_enriched": "|"
   },
   {
    "name": "dsh-bg-skin",
@@ -518565,7 +520761,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-bg-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jinzhengen964-cmyk",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-doc-present",
@@ -518590,7 +520791,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-doc-present",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "auraxm",
+   "_enriched": "|"
   },
   {
    "name": "dsh-calendar",
@@ -518613,7 +520819,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-calendar-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 9,
+   "depsOfficial": 8,
+   "repoOwner": "necokeine",
+   "_enriched": "|"
   },
   {
    "name": "dsh-archived-sessions",
@@ -518638,7 +520849,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-archived-sessions-9",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "hashdiana",
+   "_enriched": "|"
   },
   {
    "name": "dsh-timeline",
@@ -518661,7 +520877,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-timeline-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "hemo94931",
+   "_enriched": "|"
   },
   {
    "name": "dsh-kit",
@@ -518686,7 +520907,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-kit-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jlu-lujing",
+   "_enriched": "|"
   },
   {
    "name": "dsh-screen-roach",
@@ -518709,7 +520935,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-screen-roach",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mark-smallcharlie",
+   "_enriched": "|"
   },
   {
    "name": "memory-auditor",
@@ -518734,7 +520965,12 @@
    ],
    "trust": "Silver",
    "slug": "memory-auditor",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yangfei222666-9",
+   "_enriched": "|"
   },
   {
    "name": "celtic-adventure-skin",
@@ -518759,7 +520995,12 @@
    ],
    "trust": "Silver",
    "slug": "celtic-adventure-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "junhousheng-serena",
+   "_enriched": "|"
   },
   {
    "name": "dsh-frieren-zzj",
@@ -518782,7 +521023,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-frieren-zzj",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zzjzgz",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-period-hint",
@@ -518805,7 +521051,12 @@
    "ucs": [],
    "trust": "Bronze",
    "slug": "dsh-client-ui-period-hint",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "aqiane",
+   "_enriched": "|"
   },
   {
    "name": "DSH-CustomWallpapers-Glassmorphism-Theme",
@@ -518830,7 +521081,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-customwallpapers-glassmorphism-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sujiu0616-art",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-tools",
@@ -518853,7 +521109,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-ui-tools-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "liukj98",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-vibecontroller",
@@ -518876,7 +521137,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-client-ui-vibecontroller",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "squirrelbullet",
+   "_enriched": "|"
   },
   {
    "name": "dsh-update",
@@ -518901,7 +521167,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-update",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "addd1118",
+   "_enriched": "|"
   },
   {
    "name": "dsh-soft-glass-ui",
@@ -518926,7 +521197,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-soft-glass-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zzc269",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-enter-newline",
@@ -518951,7 +521227,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-enter-newline",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wuxie233",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skin-center",
@@ -518976,7 +521257,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-skin-center",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "bruce-hmz",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-kanban",
@@ -519002,7 +521288,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-kanban",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 7,
+   "depsOfficial": 4,
+   "repoOwner": "wuxie233",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-busy-enter-steer",
@@ -519027,7 +521318,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-plugin-busy-enter-steer",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wuxie233",
+   "_enriched": "|"
   },
   {
    "name": "dsh-workspace-files",
@@ -519052,7 +521348,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-workspace-files-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "momojie-s",
+   "_enriched": "|"
   },
   {
    "name": "dsh-message-edit",
@@ -519077,7 +521378,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-message-edit-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "twilightspirit",
+   "_enriched": "|"
   },
   {
    "name": "ds-balance",
@@ -519102,7 +521408,12 @@
    ],
    "trust": "Gold",
    "slug": "ds-balance-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "jovanhe",
+   "_enriched": "|"
   },
   {
    "name": "mira_live2d",
@@ -519125,7 +521436,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "mira-live2d",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xhqm-xyz",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-groups",
@@ -519150,7 +521466,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-session-groups",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "wheam",
+   "_enriched": "|"
   },
   {
    "name": "dsh-peak-hours-banner",
@@ -519175,7 +521496,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-peak-hours-banner",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "thrudcoco",
+   "_enriched": "|"
   },
   {
    "name": "deepseek-ui-agent-sky",
@@ -519200,7 +521526,12 @@
    ],
    "trust": "Silver",
    "slug": "deepseek-ui-agent-sky",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "guoan1tang",
+   "_enriched": "|"
   },
   {
    "name": "dsh-one-dark-pro",
@@ -519225,7 +521556,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-one-dark-pro",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "theheartfickle",
+   "_enriched": "|"
   },
   {
    "name": "dsh-model-provider-badge",
@@ -519248,7 +521584,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-model-provider-badge-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "cknksnd",
+   "_enriched": "|"
   },
   {
    "name": "dsh-add-image-button",
@@ -519275,7 +521616,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-add-image-button",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yaya716",
+   "_enriched": "|"
   },
   {
    "name": "dsh-balance",
@@ -519298,7 +521644,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-balance-21",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 5,
+   "repoOwner": "addd1118",
+   "_enriched": "|"
   },
   {
    "name": "dsh-material-file-icons",
@@ -519325,7 +521676,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-material-file-icons",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sarfarazstark",
+   "_enriched": "|"
   },
   {
    "name": "dsh-locale-de",
@@ -519348,7 +521704,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-locale-de",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "kompetenzteam",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-beautify",
@@ -519373,7 +521734,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-beautify",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sqs404",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-recipes",
@@ -519396,7 +521762,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-client-ui-recipes",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 7,
+   "depsOfficial": 7,
+   "repoOwner": "moolmool114",
+   "_enriched": "|"
   },
   {
    "name": "dsh-deepseek-usage",
@@ -519421,7 +521792,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-deepseek-usage-9",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "scientisbo",
+   "_enriched": "|"
   },
   {
    "name": "dsh-notify",
@@ -519446,7 +521822,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-notify-18",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 4,
+   "depsOfficial": 1,
+   "repoOwner": "having5548",
+   "_enriched": "|"
   },
   {
    "name": "dsh-image-preview",
@@ -519471,7 +521852,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-image-preview-4",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 14,
+   "depsOfficial": 13,
+   "repoOwner": "leonardoxr",
+   "_enriched": "|"
   },
   {
    "name": "dsh-codex-usage",
@@ -519494,7 +521880,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-codex-usage-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 9,
+   "depsOfficial": 9,
+   "repoOwner": "leonardoxr",
+   "_enriched": "|"
   },
   {
    "name": "dsh-system-fonts",
@@ -519519,7 +521910,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-system-fonts",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 5,
+   "depsOfficial": 5,
+   "repoOwner": "kira4094",
+   "_enriched": "|"
   },
   {
    "name": "dsh-theme-lab",
@@ -519544,7 +521940,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-theme-lab",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "slymaster",
+   "_enriched": "|"
   },
   {
    "name": "dsh-question-rail",
@@ -519567,7 +521968,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-question-rail",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 4,
+   "repoOwner": "0w0miki",
+   "_enriched": "|"
   },
   {
    "name": "dsh-lego-plugin",
@@ -519592,7 +521998,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-lego-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "xiaoke8698",
+   "_enriched": "|"
   },
   {
    "name": "dsh-Minesweeper",
@@ -519615,7 +522026,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-minesweeper-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 3,
+   "repoOwner": "jinzheng8115",
+   "_enriched": "|"
   },
   {
    "name": "dsh-done-badge",
@@ -519641,7 +522057,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-done-badge",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "skurasshly",
+   "_enriched": "|"
   },
   {
    "name": "dsh-theme-hacker-terminal",
@@ -519668,7 +522089,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-theme-hacker-terminal",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xiaoluofoxington",
+   "_enriched": "|"
   },
   {
    "name": "dsh-model-search-plugin",
@@ -519693,7 +522119,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-model-search-plugin-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "chancoki",
+   "_enriched": "|"
   },
   {
    "name": "dsh-chat-enhancer",
@@ -519718,7 +522149,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-chat-enhancer",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "tieboyh",
+   "_enriched": "|"
   },
   {
    "name": "dsh-power-button",
@@ -519741,7 +522177,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-power-button-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 7,
+   "depsOfficial": 5,
+   "repoOwner": "yuyangouc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-traffic-light",
@@ -519766,7 +522207,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-traffic-light-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "aliuguofa",
+   "_enriched": "|"
   },
   {
    "name": "dsh-deliverables-toggle",
@@ -519792,7 +522238,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-deliverables-toggle",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 7,
+   "depsOfficial": 6,
+   "repoOwner": "zheng16965",
+   "_enriched": "|"
   },
   {
    "name": "v-manager-dsh-pet",
@@ -519817,7 +522268,12 @@
    ],
    "trust": "Gold",
    "slug": "v-manager-dsh-pet",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "lolancier",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-pin-session",
@@ -519842,7 +522298,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-plugin-pin-session",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "nattocb",
+   "_enriched": "|"
   },
   {
    "name": "dsh-deepseek-peak-indicator",
@@ -519865,7 +522326,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-deepseek-peak-indicator",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "dda-digital",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-id",
@@ -519890,7 +522356,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-session-id-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lucienll",
+   "_enriched": "|"
   },
   {
    "name": "dsh-claude-usage",
@@ -519913,7 +522384,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-claude-usage",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 9,
+   "depsOfficial": 9,
+   "repoOwner": "leonardoxr",
+   "_enriched": "|"
   },
   {
    "name": "dsh-open-folder",
@@ -519938,7 +522414,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-open-folder",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "kurekaruna",
+   "_enriched": "|"
   },
   {
    "name": "dsh-status-bar-config",
@@ -519963,7 +522444,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-status-bar-config",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 12,
+   "depsOfficial": 11,
+   "repoOwner": "leonardoxr",
+   "_enriched": "|"
   },
   {
    "name": "dsh-minimax-usage",
@@ -519988,7 +522474,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-minimax-usage-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 4,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "pan17",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skin-chengzi",
@@ -520014,7 +522505,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-skin-chengzi",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jer67107-cyber",
+   "_enriched": "|"
   },
   {
    "name": "dsh-undo",
@@ -520039,7 +522535,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-undo-3",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "tofe98",
+   "_enriched": "|"
   },
   {
    "name": "dsh-blackjack",
@@ -520062,7 +522563,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-blackjack-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yul761",
+   "_enriched": "|"
   },
   {
    "name": "dsh-artist-mode",
@@ -520088,7 +522594,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-artist-mode",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 3,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "asher-2000",
+   "_enriched": "|"
   },
   {
    "name": "dsh-timeline-enhance",
@@ -520113,7 +522624,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-timeline-enhance",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "lianginx",
+   "_enriched": "|"
   },
   {
    "name": "dsh-edex-xry-ui",
@@ -520138,7 +522654,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-edex-xry-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ph4310822",
+   "_enriched": "|"
   },
   {
    "name": "dsh-a11y-announcer",
@@ -520164,7 +522685,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-a11y-announcer",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "slohmaier",
+   "_enriched": "|"
   },
   {
    "name": "dsh-nothing-skin",
@@ -520189,7 +522715,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-nothing-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "cinnamobot",
+   "_enriched": "|"
   },
   {
    "name": "dsh-deep-whale",
@@ -520214,7 +522745,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-deep-whale-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "minglink",
+   "_enriched": "|"
   },
   {
    "name": "dsh-msg-nav-track",
@@ -520240,7 +522776,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-msg-nav-track",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yaya716",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobile-ux",
@@ -520263,7 +522804,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-mobile-ux",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "wangyuanchuan2022",
+   "_enriched": "|"
   },
   {
    "name": "dsh-disclosure-tweaks",
@@ -520288,7 +522834,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-disclosure-tweaks",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "cinnamobot",
+   "_enriched": "|"
   },
   {
    "name": "dsh-better-sidebar",
@@ -520311,7 +522862,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-better-sidebar-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "minglink",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-details-host",
@@ -520334,7 +522890,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-client-ui-details-host",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 9,
+   "depsOfficial": 8,
+   "repoOwner": "cherrchen",
+   "_enriched": "|"
   },
   {
    "name": "dsh-task-sounds",
@@ -520359,7 +522920,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-task-sounds",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "henrytang2011win-coder",
+   "_enriched": "|"
   },
   {
    "name": "ghost-refresh",
@@ -520382,7 +522948,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "ghost-refresh",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zomicc",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-turn-rail",
@@ -520408,7 +522979,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-ui-turn-rail",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 8,
+   "depsOfficial": 7,
+   "repoOwner": "henryhwong",
+   "_enriched": "|"
   },
   {
    "name": "dsh-question-jump-bar",
@@ -520433,7 +523009,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-question-jump-bar",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 3,
+   "depsOfficial": 2,
+   "repoOwner": "popeye1113",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-ui-session-fork",
@@ -520456,7 +523037,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-plugin-ui-session-fork",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "sandersyao",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skin-lab",
@@ -520483,7 +523069,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-skin-lab",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 7,
+   "depsOfficial": 6,
+   "repoOwner": "soarguo",
+   "_enriched": "|"
   },
   {
    "name": "dsh-wukong-zenfire",
@@ -520508,7 +523099,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-wukong-zenfire",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "ury479",
+   "_enriched": "|"
   },
   {
    "name": "dsh-compact-chat-ui",
@@ -520533,7 +523129,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-compact-chat-ui",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "secyborg",
+   "_enriched": "|"
   },
   {
    "name": "dsh-mobile-comfort",
@@ -520558,7 +523159,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-mobile-comfort",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "oksure",
+   "_enriched": "|"
   },
   {
    "name": "dsh-command-rail",
@@ -520583,7 +523189,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-command-rail",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "secyborg",
+   "_enriched": "|"
   },
   {
    "name": "dsh-ui-pricing",
@@ -520606,7 +523217,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-ui-pricing",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "ivvan3016",
+   "_enriched": "|"
   },
   {
    "name": "dsh-godot-preview",
@@ -520633,7 +523249,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-godot-preview",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 8,
+   "depsOfficial": 7,
+   "repoOwner": "baiyuscc13724-max",
+   "_enriched": "|"
   },
   {
    "name": "dsh-webui-plus",
@@ -520658,7 +523279,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-webui-plus",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "entireyu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-trace-collapse",
@@ -520683,7 +523309,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-trace-collapse",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "awesomehou",
+   "_enriched": "|"
   },
   {
    "name": "dsh-suhuang-scroll",
@@ -520708,7 +523339,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-suhuang-scroll",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 8,
+   "depsOfficial": 8,
+   "repoOwner": "yzdame",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugin-toggle",
@@ -520731,7 +523367,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-plugin-toggle-6",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "yogeek",
+   "_enriched": "|"
   },
   {
    "name": "dsh-web-restart",
@@ -520757,7 +523398,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-web-restart-8",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "bigfurma-bot",
+   "_enriched": "|"
   },
   {
    "name": "relay-dsh-plugin-workbench",
@@ -520782,7 +523428,12 @@
    ],
    "trust": "Gold",
    "slug": "relay-dsh-plugin-workbench",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "yangbobo2021",
+   "_enriched": "|"
   },
   {
    "name": "dsh-image-picker",
@@ -520809,7 +523460,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-image-picker",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "liujia-io",
+   "_enriched": "|"
   },
   {
    "name": "dsh-skin-platform",
@@ -520834,7 +523490,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-skin-platform",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mhdfy1988",
+   "_enriched": "|"
   },
   {
    "name": "dsh-add-assets",
@@ -520860,7 +523521,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-add-assets",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "navid-kianfar",
+   "_enriched": "|"
   },
   {
    "name": "dsh-usage-info",
@@ -520886,7 +523552,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-usage-info-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 4,
+   "repoOwner": "navid-kianfar",
+   "_enriched": "|"
   },
   {
    "name": "dsh-chat-rail",
@@ -520909,7 +523580,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-chat-rail-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "shao-01-test",
+   "_enriched": "|"
   },
   {
    "name": "dsh-fetch-models-search",
@@ -520934,7 +523610,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-fetch-models-search",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "masknull",
+   "_enriched": "|"
   },
   {
    "name": "dsh-system-control",
@@ -520959,7 +523640,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-system-control-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lnetrit-alt",
+   "_enriched": "|"
   },
   {
    "name": "macaron-theme",
@@ -520985,7 +523671,12 @@
    ],
    "trust": "Silver",
    "slug": "macaron-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "gitnohup",
+   "_enriched": "|"
   },
   {
    "name": "dsh-baogongtou",
@@ -521010,7 +523701,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-baogongtou",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "soulyang",
+   "_enriched": "|"
   },
   {
    "name": "dsh-remote-desktop",
@@ -521033,7 +523729,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-remote-desktop-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 0,
+   "repoOwner": "zptalk0221-cpu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-desktop-pet",
@@ -521059,7 +523760,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-desktop-pet-10",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "jiayixie-jpg",
+   "_enriched": "|"
   },
   {
    "name": "dsh-markstream",
@@ -521082,7 +523788,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-markstream",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "boomboomxx",
+   "_enriched": "|"
   },
   {
    "name": "chat-width-pro",
@@ -521105,7 +523816,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "chat-width-pro",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lzxcs",
+   "_enriched": "|"
   },
   {
    "name": "dsh-enter-swap",
@@ -521130,7 +523846,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-enter-swap",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "lzxcs",
+   "_enriched": "|"
   },
   {
    "name": "majia7-dsh-skin",
@@ -521155,7 +523876,12 @@
    ],
    "trust": "Gold",
    "slug": "majia7-dsh-skin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "carlown",
+   "_enriched": "|"
   },
   {
    "name": "apx-watchdog",
@@ -521180,7 +523906,12 @@
    ],
    "trust": "Silver",
    "slug": "apx-watchdog",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "barrierfly",
+   "_enriched": "|"
   },
   {
    "name": "dsh-multi-window",
@@ -521203,7 +523934,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-multi-window",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "niushuanan",
+   "_enriched": "|"
   },
   {
    "name": "dsh-simple-view",
@@ -521226,7 +523962,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-simple-view",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "hellofuture2068",
+   "_enriched": "|"
   },
   {
    "name": "dsh-model-usage",
@@ -521251,7 +523992,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-model-usage",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "niushuanan",
+   "_enriched": "|"
   },
   {
    "name": "dsh-pet-lulu",
@@ -521277,7 +524023,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-pet-lulu",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "che-year",
+   "_enriched": "|"
   },
   {
    "name": "dsh-theme-studio",
@@ -521302,7 +524053,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-theme-studio",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 15,
+   "depsOfficial": 14,
+   "repoOwner": "cherrchen",
+   "_enriched": "|"
   },
   {
    "name": "dsh-question-rail",
@@ -521327,7 +524083,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-question-rail-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "leonsone",
+   "_enriched": "|"
   },
   {
    "name": "dsh-gacha-viz",
@@ -521350,7 +524111,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-gacha-viz",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "fade-4869",
+   "_enriched": "|"
   },
   {
    "name": "dsh-steer-button",
@@ -521375,7 +524141,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-steer-button",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 1,
+   "repoOwner": "lyuwen",
+   "_enriched": "|"
   },
   {
    "name": "dsh-client-ui-connection-status",
@@ -521400,7 +524171,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-client-ui-connection-status",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "liangsheng999",
+   "_enriched": "|"
   },
   {
    "name": "dsh_chat_index",
@@ -521423,7 +524199,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-chat-index",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "barry-liu-001",
+   "_enriched": "|"
   },
   {
    "name": "dsh-usage-board",
@@ -521448,7 +524229,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-usage-board",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "zhm20001",
+   "_enriched": "|"
   },
   {
    "name": "dsh-bg-plugin",
@@ -521475,7 +524261,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-bg-plugin",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 4,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "xiaoxingyuemiao",
+   "_enriched": "|"
   },
   {
    "name": "dsh-balance",
@@ -521498,7 +524289,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-balance-24",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 2,
+   "depsOfficial": 2,
+   "repoOwner": "qianmoyishu",
+   "_enriched": "|"
   },
   {
    "name": "dsh-settings-extensions",
@@ -521521,7 +524317,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-settings-extensions",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "jnan-qq",
+   "_enriched": "|"
   },
   {
    "name": "dsh-sakura-theme",
@@ -521546,7 +524347,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-sakura-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 5,
+   "repoOwner": "a1303845406",
+   "_enriched": "|"
   },
   {
    "name": "dsh-message-navigator",
@@ -521569,7 +524375,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-message-navigator-2",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 4,
+   "depsOfficial": 3,
+   "repoOwner": "yx-yinhe",
+   "_enriched": "|"
   },
   {
    "name": "bench",
@@ -521592,7 +524403,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "bench",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "mauricioperera",
+   "_enriched": "|"
   },
   {
    "name": "dsh-crimson-theme",
@@ -521617,7 +524433,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-crimson-theme",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "aze0695",
+   "_enriched": "|"
   },
   {
    "name": "dsh-plugins",
@@ -521640,7 +524461,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-plugins-92",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 2,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "plusqi",
+   "_enriched": "|"
   },
   {
    "name": "dsh-model-select-style",
@@ -521665,7 +524491,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-model-select-style",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "qgx1992",
+   "_enriched": "|"
   },
   {
    "name": "gh-discussions",
@@ -521690,7 +524521,12 @@
    ],
    "trust": "Silver",
    "slug": "gh-discussions",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 1,
+   "depsOfficial": 1,
+   "repoOwner": "mauricioperera",
+   "_enriched": "|"
   },
   {
    "name": "dsh-cursor-passthrough",
@@ -521713,7 +524549,12 @@
    "ucs": [],
    "trust": "Gold",
    "slug": "dsh-cursor-passthrough",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 0,
+   "depsOfficial": 0,
+   "repoOwner": "mingzhong15",
+   "_enriched": "|"
   },
   {
    "name": "dsh-session-hover-preview",
@@ -521736,7 +524577,12 @@
    "ucs": [],
    "trust": "Silver",
    "slug": "dsh-session-hover-preview",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 5,
+   "repoOwner": "michaelgong",
+   "_enriched": "|"
   },
   {
    "name": "dsh-subagent-route-badges",
@@ -521761,7 +524607,12 @@
    ],
    "trust": "Gold",
    "slug": "dsh-subagent-route-badges",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "alaxrpg",
+   "_enriched": "|"
   },
   {
    "name": "dsh-task-board",
@@ -521787,7 +524638,12 @@
    ],
    "trust": "Silver",
    "slug": "dsh-task-board-5",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 6,
+   "depsOfficial": 5,
+   "repoOwner": "zhangjunjesse",
+   "_enriched": "|"
   },
   {
    "name": "permission-popup",
@@ -521812,7 +524668,12 @@
    ],
    "trust": "Gold",
    "slug": "permission-popup",
-   "platform": "any"
+   "platform": "any",
+   "contributors": 0,
+   "depCount": 5,
+   "depsOfficial": 5,
+   "repoOwner": "wxjgit",
+   "_enriched": "|"
   },
   {
    "name": "dsh-balance-pill",
@@ -638525,6 +641386,104 @@
    "trust": "Unrated",
    "slug": "haosizheng-dsh-gameartkit",
    "platform": "any"
+  },
+  {
+   "name": "@Mikefwj/dsh-ZhiBai-harness",
+   "url": "https://github.com/mikefwj/dsh-zhibai-harness",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "dsh-ZhiBai harness · 鲸梦 — living deep-sea whale desktop background theme for DeepSeek Harness. Original animated whale,",
+   "desc_en": "dsh-ZhiBai harness · 鲸梦 — living deep-sea whale desktop background theme for DeepSeek Harness. Original animated whale,",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Skins & Themes"
+   ],
+   "trust": "Unrated",
+   "slug": "mikefwj-dsh-zhibai-harness",
+   "platform": "any"
+  },
+  {
+   "name": "@miorin-chan/dsh-interaction-ui",
+   "url": "https://github.com/miorin-chan/dsh-interaction-ui",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Anchored interaction panels and composer notices for DSH plugins.",
+   "desc_en": "Anchored interaction panels and composer notices for DSH plugins.",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "miorin-chan-dsh-interaction-ui",
+   "platform": "any"
+  },
+  {
+   "name": "@miorin-chan/dsh-global-overlay",
+   "url": "https://github.com/miorin-chan/dsh-global-overlay",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Shared global overlay coordination for DeepSeek Harness client plugins.",
+   "desc_en": "Shared global overlay coordination for DeepSeek Harness client plugins.",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Notifications"
+   ],
+   "trust": "Unrated",
+   "slug": "miorin-chan-dsh-global-overlay",
+   "platform": "any"
+  },
+  {
+   "name": "@ksmord/dsh-shadcn-ui",
+   "url": "https://github.com/ksmord/dsh-shadcn-ui",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "shadcn/ui for DSH Go — 62 components, design tokens, 2 themes and an offline canvas (DSH Go native plugin)",
+   "desc_en": "shadcn/ui for DSH Go — 62 components, design tokens, 2 themes and an offline canvas (DSH Go native plugin)",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Skins & Themes"
+   ],
+   "trust": "Unrated",
+   "slug": "ksmord-dsh-shadcn-ui",
+   "platform": "any"
   }
  ],
  "Knowledge": [
@@ -721824,6 +724783,31 @@
    "trust": "Unrated",
    "slug": "12lai12-dsh-doc-write-gate",
    "platform": "any"
+  },
+  {
+   "name": "@DeepSeek-fish/dsh-character-hub",
+   "url": "https://github.com/deepseek-fish/dsh-character-hub",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Character Hub for DeepSeek Harness: edit character personas and memory folders, and register them as Agent presets.",
+   "desc_en": "Character Hub for DeepSeek Harness: edit character personas and memory folders, and register them as Agent presets.",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Memory"
+   ],
+   "trust": "Unrated",
+   "slug": "deepseek-fish-dsh-character-hub",
+   "platform": "any"
   }
  ],
  "Desktop": [
@@ -789734,6 +792718,55 @@
    "trust": "Unrated",
    "slug": "zhangjingpei-dsh-workspace-expander",
    "platform": "any"
+  },
+  {
+   "name": "@mozunking/dsh-middle-examples",
+   "url": "https://github.com/mozunking/dsh-middle-examples",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "dsh-middle 插件发布包与 4 个可直接导入的示例工作台（原型 / 应用 / 数据 / 功能）",
+   "desc_en": "dsh-middle 插件发布包与 4 个可直接导入的示例工作台（原型 / 应用 / 数据 / 功能）",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [],
+   "trust": "Unrated",
+   "slug": "mozunking-dsh-middle-examples",
+   "platform": "any"
+  },
+  {
+   "name": "@genzai-project/dsh-genzai-sim-agi",
+   "url": "https://github.com/genzai-project/dsh-genzai-sim-agi",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "GENZAI — 单主人的 sim-agi 模拟：会记忆、会遗忘、有作息、有桌宠的 DSH 插件",
+   "desc_en": "GENZAI — 单主人的 sim-agi 模拟：会记忆、会遗忘、有作息、有桌宠的 DSH 插件",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Creator & social",
+    "Memory"
+   ],
+   "trust": "Unrated",
+   "slug": "genzai-project-dsh-genzai-sim-agi",
+   "platform": "any"
   }
  ],
  "Automation": [
@@ -844634,6 +847667,31 @@
    "ucs": [],
    "trust": "Unrated",
    "slug": "dawnmlxh-dsh-makeit",
+   "platform": "any"
+  },
+  {
+   "name": "@quwang2000/dsh-auto-tick-plugins",
+   "url": "https://github.com/quwang2000/dsh-auto-tick-plugins",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Auto Tick plugins for DeepSeek Harness: plan-aware advance loop (host) and settings + overlay UI",
+   "desc_en": "Auto Tick plugins for DeepSeek Harness: plan-aware advance loop (host) and settings + overlay UI",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Agent orchestration"
+   ],
+   "trust": "Unrated",
+   "slug": "quwang2000-dsh-auto-tick-plugins",
    "platform": "any"
   }
  ],
@@ -900136,6 +903194,56 @@
    "trust": "Unrated",
    "slug": "hpuhsp-dsh-hindsight-dashboard",
    "platform": "any"
+  },
+  {
+   "name": "@miorin-chan/dsh-session-list",
+   "url": "https://github.com/miorin-chan/dsh-session-list",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Shared DSH session browser, sidebar state, search and archive navigation",
+   "desc_en": "Shared DSH session browser, sidebar state, search and archive navigation",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Web search"
+   ],
+   "trust": "Unrated",
+   "slug": "miorin-chan-dsh-session-list",
+   "platform": "any"
+  },
+  {
+   "name": "@wowguoqing/dsh-proxy-switch",
+   "url": "https://github.com/wowguoqing/dsh-proxy-switch",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "DeepSeek Harness plugin: fix web_fetch \"non-public IP address\" errors behind Clash/Surge/v2rayN TUN fake-IP.",
+   "desc_en": "DeepSeek Harness plugin: fix web_fetch \"non-public IP address\" errors behind Clash/Surge/v2rayN TUN fake-IP.",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Web search"
+   ],
+   "trust": "Unrated",
+   "slug": "wowguoqing-dsh-proxy-switch",
+   "platform": "any"
   }
  ],
  "Terminal": [
@@ -924218,8 +927326,7 @@
    "license": "",
    "ucs": [
     "Storage",
-    "File",
-    "Web search"
+    "File"
    ],
    "trust": "Unrated",
    "slug": "dsh-archived-manager",
@@ -951845,6 +954952,31 @@
    "ucs": [],
    "trust": "Unrated",
    "slug": "yuchangcq-dsh-quick-publish",
+   "platform": "any"
+  },
+  {
+   "name": "@xian-yu-zhao/dsh-context-manager",
+   "url": "https://github.com/xian-yu-zhao/dsh-context-manager",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "Manage a DSH session's model context: delete single messages or whole conversation turns (roll back to the start of a",
+   "desc_en": "Manage a DSH session's model context: delete single messages or whole conversation turns (roll back to the start of a",
+   "desc_zh": "",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Memory"
+   ],
+   "trust": "Unrated",
+   "slug": "xian-yu-zhao-dsh-context-manager",
    "platform": "any"
   }
  ],
@@ -1157564,6 +1160696,31 @@
    "ucs": [],
    "trust": "Unrated",
    "slug": "radient-ml-dsh-radient",
+   "platform": "any"
+  },
+  {
+   "name": "@ccwsq/dsh-plugin-task-complete-reminder",
+   "url": "https://github.com/ccwsq/dsh-plugin-task-complete-reminder",
+   "pkg": "",
+   "ver": "",
+   "npm": false,
+   "test": "listed",
+   "desc": "DSH task completion popup with an original configurable melody. Publisher: mike wen.",
+   "desc_en": "DSH task completion popup with an original configurable melody. Publisher: mike wen.",
+   "desc_zh": "",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "language": "",
+   "updated": "",
+   "archived": false,
+   "added": "2026-12-26",
+   "license": "",
+   "ucs": [
+    "Notifications"
+   ],
+   "trust": "Unrated",
+   "slug": "ccwsq-dsh-plugin-task-complete-reminder",
    "platform": "any"
   }
  ]
