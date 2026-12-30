@@ -1050,6 +1050,18 @@
   ]
  },
  {
+  "github": "cyhano",
+  "avatar": "https://avatars.githubusercontent.com/u/32238934?v=4",
+  "plugins": [
+   {
+    "name": "@cyhano/ds-bot-token-usage",
+    "slug": "ds-bot-token-usage",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
   "github": "Dalizi2026",
   "avatar": "https://avatars.githubusercontent.com/u/285649053?v=4",
   "plugins": [
@@ -1476,6 +1488,18 @@
    {
     "name": "deepseek-harness-forge-plugins",
     "slug": "deepseek-harness-forge-plugins",
+    "npm": false,
+    "pkg": ""
+   }
+  ]
+ },
+ {
+  "github": "jiwangyihao",
+  "avatar": "https://avatars.githubusercontent.com/u/51940778?v=4",
+  "plugins": [
+   {
+    "name": "@jiwangyihao/dsh-omp-search",
+    "slug": "jiwangyihao-dsh-omp-search",
     "npm": false,
     "pkg": ""
    }
@@ -1994,6 +2018,18 @@
     "slug": "dsh-llm-gateway-compat",
     "npm": true,
     "pkg": "dsh-llm-gateway-compat"
+   }
+  ]
+ },
+ {
+  "github": "Songsong13667288759",
+  "avatar": "https://avatars.githubusercontent.com/u/373487212?v=4",
+  "plugins": [
+   {
+    "name": "@Songsong13667288759/six-way-reconcile",
+    "slug": "songsong13667288759-six-way-reconcile",
+    "npm": false,
+    "pkg": ""
    }
   ]
  },
